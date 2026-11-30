@@ -11,6 +11,8 @@
 <a href="xia/latest/xia-primary-latest.svg"><img src="xia/latest/xia-primary-latest.svg" alt="夏 Xià" height="200"></a>
 
 - 角色：夏 Xià 系列的母品牌
+- 用途：此标志也用作个人社交平台的头像。
+- 相关链接：[GitHub 个人主页](<https://github.com/XiaTian-X>)
 - 当前发布：[r2](xia/releases/r2/release.md) · [使用指南](xia/releases/r2/guide.md)
 - 固定地址（始终指向当前发布）：[`xia/latest/`](xia/latest/)
 
@@ -19,6 +21,7 @@
 <a href="mengxia/latest/mengxia-primary-latest.svg"><img src="mengxia/latest/mengxia-primary-latest.svg" alt="梦夏 Mèng Xià" height="200"></a>
 
 - 角色：夏 Xià 系列的子品牌
+- 相关链接：[主仓库](<https://github.com/XiaTian-X/MengXia>)
 - 当前发布：[r1](mengxia/releases/r1/release.md) · [使用指南](mengxia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`mengxia/latest/`](mengxia/latest/)
 
@@ -27,6 +30,7 @@
 <a href="tongxia/latest/tongxia-primary-latest.svg"><img src="tongxia/latest/tongxia-primary-latest.svg" alt="同夏 Tóng Xià" height="200"></a>
 
 - 角色：夏 Xià 系列的子品牌
+- 相关链接：[主仓库](<https://github.com/XiaTian-X/TongXia>)
 - 当前发布：[r1](tongxia/releases/r1/release.md) · [使用指南](tongxia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`tongxia/latest/`](tongxia/latest/)
 
@@ -35,6 +39,7 @@
 <a href="yangxia/latest/yangxia-primary-latest.svg"><img src="yangxia/latest/yangxia-primary-latest.svg" alt="养夏 Yǎng Xià" height="200"></a>
 
 - 角色：夏 Xià 系列的子品牌
+- 相关链接：[主仓库](<https://github.com/XiaTian-X/YangXia>)
 - 当前发布：[r1](yangxia/releases/r1/release.md) · [使用指南](yangxia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`yangxia/latest/`](yangxia/latest/)
 
@@ -43,6 +48,7 @@
 <a href="yinxia/latest/yinxia-primary-latest.svg"><img src="yinxia/latest/yinxia-primary-latest.svg" alt="印夏 Yìn Xià" height="200"></a>
 
 - 角色：夏 Xià 系列的子品牌
+- 相关链接：[主仓库](<https://github.com/XiaTian-X/YinXia>)
 - 当前发布：[r1](yinxia/releases/r1/release.md) · [使用指南](yinxia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`yinxia/latest/`](yinxia/latest/)
 
@@ -51,6 +57,7 @@
 <a href="yunxia/latest/yunxia-primary-latest.svg"><img src="yunxia/latest/yunxia-primary-latest.svg" alt="允夏 Yǔn Xià" height="200"></a>
 
 - 角色：夏 Xià 系列的子品牌
+- 相关链接：[主仓库](<https://github.com/XiaTian-X/YunXia>) · [协议仓库](<https://github.com/XiaTian-X/YunXia-Agreements>)
 - 当前发布：[r1](yunxia/releases/r1/release.md) · [使用指南](yunxia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`yunxia/latest/`](yunxia/latest/)
 
