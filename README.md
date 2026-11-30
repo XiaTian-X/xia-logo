@@ -72,12 +72,22 @@
 
 ## 使用声明
 
-本仓库中的标志、字标及相关设计文件均为夏（[XiaTian-X](https://github.com/XiaTian-X)）的个人品牌资产，保留所有权利。
+自 2026 年 11 月 30 日起，夏Xià以个人身份，在其有权授权的范围内，对下列图样采用《允夏品牌标识展示许可证》正式版 `2026.11.30`（`yunxia-brand-mark-display-license`）。公开署名为 **夏Xià**。[许可全文](LICENSE.md) · [正式发布](https://github.com/XiaTian-X/YunXia-Agreements/releases/tag/yunxia-brand-mark-display-license/v2026.11.30)
 
-- 仅供查看与参考；未经许可，不得商用、修改、再分发，或用作其他产品、服务、组织的标识。
-- 介绍、链接或引用本品牌及其项目时，可原样展示标志；不得修改，也不得暗示赞助、合作或认可关系。
-- 正式许可证正在制定中，发布前以本声明为准。如需其他用途，请在本仓库[提交 Issue](https://github.com/XiaTian-X/xia-logo/issues) 联系。
-- 标志所用字体（霞鹜文楷、LxgwPinyin）依 [SIL Open Font License 1.1](https://openfontlicense.org) 授权；字体的授权不延伸到标志本身。
+| 标识及所指对象 | 纳入许可的发布 | 夏Xià运营或维护的官方入口 |
+| --- | --- | --- |
+| 夏 · 夏Xià的个人品牌 | [r1](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/xia/releases/r1)、[r2](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/xia/releases/r2) | [个人主页](https://github.com/XiaTian-X) |
+| 梦夏 · MengXia 项目 | [r1](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/mengxia/releases/r1) | [主仓库](https://github.com/XiaTian-X/MengXia) |
+| 同夏 · TongXia 项目 | [r1](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/tongxia/releases/r1) | [主仓库](https://github.com/XiaTian-X/TongXia) |
+| 养夏 · YangXia 项目 | [r1](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/yangxia/releases/r1) | [主仓库](https://github.com/XiaTian-X/YangXia) |
+| 印夏 · YinXia 项目 | [r1](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/yinxia/releases/r1) | [主仓库](https://github.com/XiaTian-X/YinXia) |
+| 允夏 · YunXia 项目 | [r1](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/yunxia/releases/r1) | [主仓库](https://github.com/XiaTian-X/YunXia) · [协议仓库](https://github.com/XiaTian-X/YunXia-Agreements) |
+
+**图样与规范。** 以上各发布的 `layouts/*.svg` 全部纳入，包括夏的历史版 r1。每个发布目录中的 `guide.md` 是该版本的视觉规范。同一固定提交中，各品牌 `latest/` 下已有的彩色、单色和反白 SVG 副本也纳入，以其对应发布的指南为准。未发布的探索稿在本次授权范围之外。今后新增或替换的图样、配色与规范，须由夏Xià另行确认。[固定素材清单与目录](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e)
+
+**展示与身份。** 可按许可在介绍、链接、报道或评论相应对象时展示图样，包括在商业出版物中展示。请标注夏Xià、图样来源和采用声明，遵守对应版本的视觉规范，并如实呈现双方关系。将“夏”设为账号头像的授权限夏Xià本人运营的账号，第三方共用头像须另获许可。表中的官方项目可用对应标志标识自身，例如在官方仓库、README 或发行物中展示。印夏 README 页首可使用印夏标志。
+
+**其他权利。** 采用前已取得的有效授权继续按原条件行使。标识展示许可限于指定图样；软件、说明文档及第三方材料各依其适用条款。当前发布所用霞鹜文楷与 Lxgw Pinyin，以及历史探索稿所用思源黑体 SC Bold，其字体软件各依 [SIL Open Font License 1.1](https://openfontlicense.org) 授权。如需其他用途，可在本仓库[提交 Issue](https://github.com/XiaTian-X/xia-logo/issues) 联系。
 
 ---
 
