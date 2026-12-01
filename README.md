@@ -72,7 +72,7 @@
 
 ## 使用声明
 
-自 2026 年 11 月 30 日起，夏 Xià以个人身份，在其有权授权的范围内，对下列图样采用《允夏品牌标识展示许可证》正式版 `2026.11.30`（`yunxia-brand-mark-display-license`）。公开署名为 **夏 Xià**。[许可全文](LICENSE.md) · [正式发布](https://github.com/XiaTian-X/YunXia-Agreements/releases/tag/yunxia-brand-mark-display-license/v2026.11.30)
+自 2026 年 11 月 30 日起，夏 Xià以个人身份，在其有权授权的范围内，对下列图样采用《允夏品牌标识展示许可证》正式版 `2026.11.30`（`yunxia-brand-mark-display-license`）。现行公开署名为 **夏 Xià**。此前使用的「夏Xià」指同一许可人。已发布的许可证正文和既有声明中的「夏Xià」继续有效，转交这些材料时请保留原署名。[许可全文](LICENSE.md) · [正式发布](https://github.com/XiaTian-X/YunXia-Agreements/releases/tag/yunxia-brand-mark-display-license/v2026.11.30)
 
 | 标识及所指对象 | 纳入许可的发布 | 夏 Xià运营或维护的官方入口 |
 | --- | --- | --- |
