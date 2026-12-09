@@ -32,6 +32,7 @@ tongxia = "Tóng Xià"
 mengxia = "Mèng Xià"
 yunxia = "Yǔn Xià"
 yangxia = "Yǎng Xià"
+muxia = "Mù Xià"
 
 # 系列拼音名（显示为“汉字 拼音”）：系列名 = "拼音"
 [readme.series]
@@ -44,6 +45,7 @@ xia = "此标志也用作个人社交平台的头像。"
 [readme.links]
 xia = [{ label = "GitHub 个人主页", url = "https://github.com/XiaTian-X" }]
 mengxia = [{ label = "主仓库", url = "https://github.com/XiaTian-X/MengXia" }]
+muxia = [{ label = "主仓库", url = "https://github.com/XiaTian-X/MuXia" }]
 tongxia = [{ label = "主仓库", url = "https://github.com/XiaTian-X/TongXia" }]
 yangxia = [{ label = "主仓库", url = "https://github.com/XiaTian-X/YangXia" }]
 yinxia = [{ label = "主仓库", url = "https://github.com/XiaTian-X/YinXia" }]
