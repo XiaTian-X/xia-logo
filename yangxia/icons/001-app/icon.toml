@@ -7,6 +7,6 @@ uses = ["app"]
 
 [state]
 release = "r1"
-selected = ""
+selected = "v009"
 pending = ""
 updated = "2026-12-09"
