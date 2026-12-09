@@ -6,7 +6,7 @@ client = "Myself"
 created = "2026-12-09"
 
 [state]
-stage = "releasing"
+stage = "delivered"
 selected_direction = "A"
 selected_version = "A-v010"
 current_release = "r1"
