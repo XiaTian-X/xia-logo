@@ -25,6 +25,15 @@
 - 当前发布：[r1](mengxia/releases/r1/release.md) · [使用指南](mengxia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`mengxia/latest/`](mengxia/latest/)
 
+### 幕夏 Mù Xià
+
+<a href="muxia/latest/muxia-primary-latest.svg"><img src="muxia/latest/muxia-primary-latest.svg" alt="幕夏 Mù Xià" height="200"></a>
+
+- 角色：夏 Xià 系列的子品牌
+- 相关链接：[主仓库](<https://github.com/XiaTian-X/MuXia>)
+- 当前发布：[r1](muxia/releases/r1/release.md) · [使用指南](muxia/releases/r1/guide.md)
+- 固定地址（始终指向当前发布）：[`muxia/latest/`](muxia/latest/)
+
 ### 同夏 Tóng Xià
 
 <a href="tongxia/latest/tongxia-primary-latest.svg"><img src="tongxia/latest/tongxia-primary-latest.svg" alt="同夏 Tóng Xià" height="200"></a>
@@ -60,12 +69,6 @@
 - 相关链接：[主仓库](<https://github.com/XiaTian-X/YunXia>) · [协议仓库](<https://github.com/XiaTian-X/YunXia-Agreements>)
 - 当前发布：[r1](yunxia/releases/r1/release.md) · [使用指南](yunxia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`yunxia/latest/`](yunxia/latest/)
-
-### 幕夏 Mù Xià
-
-尚未发布。
-
-- 相关链接：[主仓库](<https://github.com/XiaTian-X/MuXia>)
 
 ## 系列
 
