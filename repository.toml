@@ -12,12 +12,13 @@ notice = """
 | --- | --- | --- |
 | 夏 · 夏 Xià的个人品牌 | [r1](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/xia/releases/r1)、[r2](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/xia/releases/r2) | [个人主页](https://github.com/XiaTian-X) |
 | 梦夏 · MengXia 项目 | [r1](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/mengxia/releases/r1) | [主仓库](https://github.com/XiaTian-X/MengXia) |
+| 幕夏 · MuXia 项目 | [r1](https://github.com/XiaTian-X/xia-logo/tree/995827067f4b7fc45d83517e84de0846dcfe5d97/muxia/releases/r1) | [主仓库](https://github.com/XiaTian-X/MuXia) |
 | 同夏 · TongXia 项目 | [r1](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/tongxia/releases/r1) | [主仓库](https://github.com/XiaTian-X/TongXia) |
 | 养夏 · YangXia 项目 | [r1](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/yangxia/releases/r1) | [主仓库](https://github.com/XiaTian-X/YangXia) |
 | 印夏 · YinXia 项目 | [r1](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/yinxia/releases/r1) | [主仓库](https://github.com/XiaTian-X/YinXia) |
 | 允夏 · YunXia 项目 | [r1](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/yunxia/releases/r1) | [主仓库](https://github.com/XiaTian-X/YunXia) · [协议仓库](https://github.com/XiaTian-X/YunXia-Agreements) |
 
-**图样与规范。** 以上各发布的 `layouts/*.svg` 全部纳入，包括夏的历史版 r1。每个发布目录中的 `guide.md` 是该版本的视觉规范。同一固定提交中，各品牌 `latest/` 下已有的彩色、单色和反白 SVG 副本也纳入，以其对应发布的指南为准。未发布的探索稿在本次授权范围之外。今后新增或替换的图样、配色与规范，须由夏 Xià另行确认。[固定素材清单与目录](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e)
+**图样与规范。** 以上各发布的 `layouts/*.svg` 全部纳入，包括夏的历史版 r1。每个发布目录中的 `guide.md` 是该版本的视觉规范。同一固定提交中，各品牌 `latest/` 下已有的彩色、单色和反白 SVG 副本也纳入，以其对应发布的指南为准。未发布的探索稿在本次授权范围之外。幕夏 r1 自 2026 年 12 月 9 日起按同一许可纳入，以其发布提交 [`9958270`](https://github.com/XiaTian-X/xia-logo/tree/995827067f4b7fc45d83517e84de0846dcfe5d97) 为固定版本，该提交中 `muxia/latest/` 下的彩色、单色和反白 SVG 副本同样纳入。今后新增或替换的图样、配色与规范，须由夏 Xià另行确认。[固定素材清单与目录](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e)
 
 **展示与身份。** 可按许可在介绍、链接、报道或评论相应对象时展示图样，包括在商业出版物中展示。请标注夏 Xià、图样来源和采用声明，遵守对应版本的视觉规范，并如实呈现双方关系。将“夏”设为账号头像的授权限夏 Xià本人运营的账号，第三方共用头像须另获许可。表中的官方项目可用对应标志标识自身，例如在官方仓库、README 或发行物中展示。印夏 README 页首可使用印夏标志。
 
