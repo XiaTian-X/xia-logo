@@ -1,0 +1,12 @@
+# 应用图标元数据（唯一事实来源），由 ./logo icon 命令维护，请勿手改
+[icon]
+name = "app"
+title = "App 图标"
+created = "2026-12-09"
+uses = ["app"]
+
+[state]
+release = "r1"
+selected = ""
+pending = ""
+updated = "2026-12-09"
