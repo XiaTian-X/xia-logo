@@ -7,7 +7,7 @@
 | 项目 | 角色 | 母品牌发布 | 名称 | 阶段 | 方向数 | 选定方向 | 选定版本 | 当前发布 | 更新 |
 |---|---|---|---|---|---|---|---|---|---|
 | [xia](xia/brief.md) | 母品牌 | — | 夏 | delivered | 3 | C | C-v009 | r2 | 2026-10-29 |
-| [guixia](guixia/brief.md) | 子品牌 | r2 | 规夏 | exploring | 3 | A | A-v002 | — | 2026-12-10 |
+| [guixia](guixia/brief.md) | 子品牌 | r2 | 规夏 | iterating | 3 | A | A-v003 | — | 2026-12-10 |
 | [mengxia](mengxia/brief.md) | 子品牌 | r2 | 梦夏 | delivered | 4 | E | E-v002 | r1 | 2026-10-30 |
 | [muxia](muxia/brief.md) | 子品牌 | r2 | 幕夏 | delivered | 3 | A | A-v010 | r1 | 2026-12-09 |
 | [tongxia](tongxia/brief.md) | 子品牌 | r2 | 同夏 | delivered | 4 | B | B-v007 | r1 | 2026-10-29 |

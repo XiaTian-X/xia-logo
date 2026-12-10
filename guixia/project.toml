@@ -6,14 +6,16 @@ client = "Myself"
 created = "2026-12-10"
 
 [state]
-stage = "exploring"
+stage = "iterating"
 selected_direction = "A"
-selected_version = "A-v002"
+selected_version = "A-v003"
 current_release = ""
 updated = "2026-12-10"
 
 # 色板与配色模式继承自母品牌 xia（r2），按系列规则维护
 [palette]
+# 主题色黛青 daiqing 由用户 2026-12-10 选定
+daiqing = "#2F5D62"
 vermilion = "#D9531E"
 paper = "#FBF3E8"
 night_blue = "#1E3A5F"
@@ -24,6 +26,7 @@ ink = "#1A1A1A"
 [color_modes]
 modes = ["color", "mono", "reversed"]
 [color_modes.mono]
+daiqing = "#000000"
 vermilion = "#000000"
 paper = "#FFFFFF"
 night_blue = "#000000"
@@ -31,6 +34,7 @@ summer_orange = "#000000"
 lotus_teal = "#000000"
 ink = "#000000"
 [color_modes.reversed]
+daiqing = "#FFFFFF"
 vermilion = "#FFFFFF"
 paper = "#000000"
 night_blue = "#FFFFFF"
