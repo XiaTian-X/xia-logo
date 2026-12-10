@@ -21,6 +21,7 @@
 <a href="guixia/latest/guixia-primary-latest.svg"><img src="guixia/latest/guixia-primary-latest.svg" alt="规夏 Guī Xià" height="200"></a>
 
 - 角色：夏 Xià 系列的子品牌
+- 相关链接：[主仓库](<https://github.com/XiaTian-X/GuiXia>)
 - 当前发布：[r1](guixia/releases/r1/release.md) · [使用指南](guixia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`guixia/latest/`](guixia/latest/)
 
@@ -97,7 +98,7 @@
 | 标识及所指对象 | 纳入许可的发布 | 夏 Xià运营或维护的官方入口 |
 | --- | --- | --- |
 | 夏 · 夏 Xià的个人品牌 | [r1](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/xia/releases/r1)、[r2](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/xia/releases/r2) | [个人主页](https://github.com/XiaTian-X) |
-| 规夏 · GuiXia 项目 | [r1](https://github.com/XiaTian-X/xia-logo/tree/6156595e5b722fb5307e733b2fd55d980b73316f/guixia/releases/r1) | 仓库筹建中 |
+| 规夏 · GuiXia 项目 | [r1](https://github.com/XiaTian-X/xia-logo/tree/6156595e5b722fb5307e733b2fd55d980b73316f/guixia/releases/r1) | [主仓库](https://github.com/XiaTian-X/GuiXia) |
 | 梦夏 · MengXia 项目 | [r1](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/mengxia/releases/r1) | [主仓库](https://github.com/XiaTian-X/MengXia) |
 | 幕夏 · MuXia 项目 | [r1](https://github.com/XiaTian-X/xia-logo/tree/995827067f4b7fc45d83517e84de0846dcfe5d97/muxia/releases/r1) | [主仓库](https://github.com/XiaTian-X/MuXia) |
 | 同夏 · TongXia 项目 | [r1](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e/tongxia/releases/r1) | [主仓库](https://github.com/XiaTian-X/TongXia) |
