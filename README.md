@@ -51,7 +51,9 @@
 - 相关链接：[主仓库](<https://github.com/XiaTian-X/YangXia>)
 - 当前发布：[r1](yangxia/releases/r1/release.md) · [使用指南](yangxia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`yangxia/latest/`](yangxia/latest/)
-- 应用图标：[App 图标](yangxia/latest/yangxia-icon-001-app-latest.svg)（App 图标）
+- 应用图标：[App 图标](yangxia/latest/yangxia-icon-001-app-latest.svg)
+
+<a href="yangxia/latest/yangxia-icon-001-app-latest.svg"><img src="yangxia/latest/yangxia-icon-001-app-latest.svg" alt="App 图标" height="64"></a>
 
 ### 印夏 Yìn Xià
 
