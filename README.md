@@ -16,6 +16,14 @@
 - 当前发布：[r2](xia/releases/r2/release.md) · [使用指南](xia/releases/r2/guide.md)
 - 固定地址（始终指向当前发布）：[`xia/latest/`](xia/latest/)
 
+### 规夏 Guī Xià
+
+<a href="guixia/latest/guixia-primary-latest.svg"><img src="guixia/latest/guixia-primary-latest.svg" alt="规夏 Guī Xià" height="200"></a>
+
+- 角色：夏 Xià 系列的子品牌
+- 当前发布：[r1](guixia/releases/r1/release.md) · [使用指南](guixia/releases/r1/guide.md)
+- 固定地址（始终指向当前发布）：[`guixia/latest/`](guixia/latest/)
+
 ### 梦夏 Mèng Xià
 
 <a href="mengxia/latest/mengxia-primary-latest.svg"><img src="mengxia/latest/mengxia-primary-latest.svg" alt="梦夏 Mèng Xià" height="200"></a>
@@ -72,10 +80,6 @@
 - 相关链接：[主仓库](<https://github.com/XiaTian-X/YunXia>) · [协议仓库](<https://github.com/XiaTian-X/YunXia-Agreements>)
 - 当前发布：[r1](yunxia/releases/r1/release.md) · [使用指南](yunxia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`yunxia/latest/`](yunxia/latest/)
-
-### 规夏 Guī Xià
-
-尚未发布。
 
 ## 系列
 
