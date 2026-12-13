@@ -2,7 +2,7 @@
 
 <!-- 由 ./logo index 自动生成，请勿手改；标题、简介、显示名与声明见 repository.toml 的 [readme] -->
 
-夏 Xià 系列品牌的 Logo 设计、版本与发布记录，由 [印夏 Yìn Xià](https://github.com/XiaTian-X/YinXia) 管理。
+夏 Xià 系列品牌的 Logo 设计、版本与发布记录，由 [印夏 YìnXià](https://github.com/XiaTian-X/YinXia) 管理。
 
 ## 品牌
 
@@ -16,45 +16,55 @@
 - 当前发布：[r2](xia/releases/r2/release.md) · [使用指南](xia/releases/r2/guide.md)
 - 固定地址（始终指向当前发布）：[`xia/latest/`](xia/latest/)
 
-### 规夏 Guī Xià
+<a name="规夏-guī-xià"></a>
 
-<a href="guixia/latest/guixia-primary-latest.svg"><img src="guixia/latest/guixia-primary-latest.svg" alt="规夏 Guī Xià" height="200"></a>
+### 规夏 GuīXià
+
+<a href="guixia/latest/guixia-primary-latest.svg"><img src="guixia/latest/guixia-primary-latest.svg" alt="规夏 GuīXià" height="200"></a>
 
 - 角色：子品牌 · 系列：夏 Xià
 - 相关链接：[主仓库](<https://github.com/XiaTian-X/GuiXia>)
 - 当前发布：[r1](guixia/releases/r1/release.md) · [使用指南](guixia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`guixia/latest/`](guixia/latest/)
 
-### 梦夏 Mèng Xià
+<a name="梦夏-mèng-xià"></a>
 
-<a href="mengxia/latest/mengxia-primary-latest.svg"><img src="mengxia/latest/mengxia-primary-latest.svg" alt="梦夏 Mèng Xià" height="200"></a>
+### 梦夏 MèngXià
+
+<a href="mengxia/latest/mengxia-primary-latest.svg"><img src="mengxia/latest/mengxia-primary-latest.svg" alt="梦夏 MèngXià" height="200"></a>
 
 - 角色：子品牌 · 系列：夏 Xià
 - 相关链接：[主仓库](<https://github.com/XiaTian-X/MengXia>)
 - 当前发布：[r1](mengxia/releases/r1/release.md) · [使用指南](mengxia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`mengxia/latest/`](mengxia/latest/)
 
-### 幕夏 Mù Xià
+<a name="幕夏-mù-xià"></a>
 
-<a href="muxia/latest/muxia-primary-latest.svg"><img src="muxia/latest/muxia-primary-latest.svg" alt="幕夏 Mù Xià" height="200"></a>
+### 幕夏 MùXià
+
+<a href="muxia/latest/muxia-primary-latest.svg"><img src="muxia/latest/muxia-primary-latest.svg" alt="幕夏 MùXià" height="200"></a>
 
 - 角色：子品牌 · 系列：夏 Xià
 - 相关链接：[主仓库](<https://github.com/XiaTian-X/MuXia>)
 - 当前发布：[r1](muxia/releases/r1/release.md) · [使用指南](muxia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`muxia/latest/`](muxia/latest/)
 
-### 同夏 Tóng Xià
+<a name="同夏-tóng-xià"></a>
 
-<a href="tongxia/latest/tongxia-primary-latest.svg"><img src="tongxia/latest/tongxia-primary-latest.svg" alt="同夏 Tóng Xià" height="200"></a>
+### 同夏 TóngXià
+
+<a href="tongxia/latest/tongxia-primary-latest.svg"><img src="tongxia/latest/tongxia-primary-latest.svg" alt="同夏 TóngXià" height="200"></a>
 
 - 角色：子品牌 · 系列：夏 Xià
 - 相关链接：[主仓库](<https://github.com/XiaTian-X/TongXia>)
 - 当前发布：[r1](tongxia/releases/r1/release.md) · [使用指南](tongxia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`tongxia/latest/`](tongxia/latest/)
 
-### 养夏 Yǎng Xià
+<a name="养夏-yǎng-xià"></a>
 
-<a href="yangxia/latest/yangxia-primary-latest.svg"><img src="yangxia/latest/yangxia-primary-latest.svg" alt="养夏 Yǎng Xià" height="200"></a>
+### 养夏 YǎngXià
+
+<a href="yangxia/latest/yangxia-primary-latest.svg"><img src="yangxia/latest/yangxia-primary-latest.svg" alt="养夏 YǎngXià" height="200"></a>
 
 - 角色：子品牌 · 系列：夏 Xià
 - 相关链接：[主仓库](<https://github.com/XiaTian-X/YangXia>)
@@ -64,18 +74,22 @@
 
 <a href="yangxia/latest/yangxia-icon-001-app-latest.svg"><img src="yangxia/latest/yangxia-icon-001-app-latest.svg" alt="App 图标" height="64"></a>
 
-### 印夏 Yìn Xià
+<a name="印夏-yìn-xià"></a>
 
-<a href="yinxia/latest/yinxia-primary-latest.svg"><img src="yinxia/latest/yinxia-primary-latest.svg" alt="印夏 Yìn Xià" height="200"></a>
+### 印夏 YìnXià
+
+<a href="yinxia/latest/yinxia-primary-latest.svg"><img src="yinxia/latest/yinxia-primary-latest.svg" alt="印夏 YìnXià" height="200"></a>
 
 - 角色：子品牌 · 系列：夏 Xià
 - 相关链接：[主仓库](<https://github.com/XiaTian-X/YinXia>)
 - 当前发布：[r1](yinxia/releases/r1/release.md) · [使用指南](yinxia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`yinxia/latest/`](yinxia/latest/)
 
-### 允夏 Yǔn Xià
+<a name="允夏-yǔn-xià"></a>
 
-<a href="yunxia/latest/yunxia-primary-latest.svg"><img src="yunxia/latest/yunxia-primary-latest.svg" alt="允夏 Yǔn Xià" height="200"></a>
+### 允夏 YǔnXià
+
+<a href="yunxia/latest/yunxia-primary-latest.svg"><img src="yunxia/latest/yunxia-primary-latest.svg" alt="允夏 YǔnXià" height="200"></a>
 
 - 角色：子品牌 · 系列：夏 Xià
 - 相关链接：[主仓库](<https://github.com/XiaTian-X/YunXia>) · [协议仓库](<https://github.com/XiaTian-X/YunXia-Agreements>)
@@ -84,7 +98,7 @@
 
 ## 系列
 
-- [夏 Xià](_series/xia/series.md) · 背书型：母品牌：夏 Xià、子品牌：规夏 Guī Xià、子品牌：梦夏 Mèng Xià、子品牌：幕夏 Mù Xià、子品牌：同夏 Tóng Xià、子品牌：养夏 Yǎng Xià、子品牌：印夏 Yìn Xià、子品牌：允夏 Yǔn Xià
+- [夏 Xià](_series/xia/series.md) · 背书型：母品牌：夏 Xià、子品牌：规夏 GuīXià、子品牌：梦夏 MèngXià、子品牌：幕夏 MùXià、子品牌：同夏 TóngXià、子品牌：养夏 YǎngXià、子品牌：印夏 YìnXià、子品牌：允夏 YǔnXià
 
 ## 标志所用字体
 

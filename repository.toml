@@ -4,7 +4,7 @@ kind = "workspace"
 # 设计仓库首页 README.md 的文字（./logo index 生成 README，其余内容来自项目记录）
 [readme]
 title = "夏 Xià · Logo 设计仓库"
-description = "夏 Xià 系列品牌的 Logo 设计、版本与发布记录，由 [印夏 Yìn Xià](https://github.com/XiaTian-X/YinXia) 管理。"
+description = "夏 Xià 系列品牌的 Logo 设计、版本与发布记录，由 [印夏 YìnXià](https://github.com/XiaTian-X/YinXia) 管理。"
 notice = """
 自 2026 年 12 月 13 日起，夏 Xià 以个人身份，在其有权授权的范围内，对下表和下文列明的图样采用《允夏品牌标识展示许可证》。基准版和本次选用版均为 `2026.12.12`。[许可全文](LICENSE.md) · [正式发布](https://github.com/XiaTian-X/YunXia-Agreements/releases/tag/yunxia-brand-mark-display-license/v2026.12.12)
 
@@ -33,13 +33,23 @@ notice = """
 # 品牌拼音名（显示为“汉字 拼音”）：项目短名 = "拼音"
 [readme.names]
 xia = "Xià"
-yinxia = "Yìn Xià"
-tongxia = "Tóng Xià"
-mengxia = "Mèng Xià"
-yunxia = "Yǔn Xià"
-yangxia = "Yǎng Xià"
-muxia = "Mù Xià"
-guixia = "Guī Xià"
+yinxia = "YìnXià"
+tongxia = "TóngXià"
+mengxia = "MèngXià"
+yunxia = "YǔnXià"
+yangxia = "YǎngXià"
+muxia = "MùXià"
+guixia = "GuīXià"
+
+# 旧版品牌标题的 GitHub 锚点。保留分写时期的外部链接，生成首页前请更新印夏。
+[readme.legacy_anchors]
+yinxia = ["印夏-yìn-xià"]
+tongxia = ["同夏-tóng-xià"]
+mengxia = ["梦夏-mèng-xià"]
+yunxia = ["允夏-yǔn-xià"]
+yangxia = ["养夏-yǎng-xià"]
+muxia = ["幕夏-mù-xià"]
+guixia = ["规夏-guī-xià"]
 
 # 系列拼音名（显示为“汉字 拼音”）：系列名 = "拼音"
 [readme.series]
