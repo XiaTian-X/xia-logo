@@ -71,3 +71,41 @@ yunxia = [
   { label = "主仓库", url = "https://github.com/XiaTian-X/YunXia" },
   { label = "协议仓库", url = "https://github.com/XiaTian-X/YunXia-Agreements" },
 ]
+
+# 各品牌的原件入口共用本仓使用声明。
+[readme.before_download]
+xia = "下载限于许可范围内的展示、获准的头像或项目用途。"
+yinxia = "下载限于许可范围内的展示、获准的头像或项目用途。"
+tongxia = "下载限于许可范围内的展示、获准的头像或项目用途。"
+mengxia = "下载限于许可范围内的展示、获准的头像或项目用途。"
+yunxia = "下载限于许可范围内的展示、获准的头像或项目用途。"
+yangxia = "下载限于许可范围内的展示、获准的头像或项目用途。"
+muxia = "下载限于许可范围内的展示、获准的头像或项目用途。"
+guixia = "下载限于许可范围内的展示、获准的头像或项目用途。"
+
+# 本仓独立采用规夏。单独打开时，请显式让 Agent 读取以下两表及注释。
+[standards.guixia]
+# 取用前先从实际 Git 根读取 origin，核对下方仓库身份（GitHub HTTPS 或 SSH，可省略 .git）。
+# 仅凭目录名或本表不能确认身份。来源不符或无法核实时停止取用，对应项记「待确认」。
+# 仅取本次涉及的规范。仅查状态、设计迭代、预览、导出或按已确认输入离线重建均跳过。
+project_id = "xia-logo"
+repository = "https://github.com/XiaTian-X/xia-logo"
+provider = "https://github.com/XiaTian-X/GuiXia"
+major = 1
+
+# 首次触发时只读一次 https://raw.githubusercontent.com/XiaTian-X/GuiXia/main/latest/manifest.json
+# 拒绝重复键，仅接受 version（1.x.y 三段数字，无前导零或附加标记）、released_at（有效 YYYY-MM-DD，
+# 不晚于北京时间当天）、source_commit（40 位小写十六进制）、files（非空原路径到 64 位小写十六进制摘要）。
+# 本任务共用该提交，从 https://raw.githubusercontent.com/XiaTian-X/GuiXia/{source_commit}/{原路径}
+# 取原始字节，校验 files 对应的 SHA-256 后使用，记录版本、提交和核验结果。核对名称、关系时另取
+# 同提交 registry/projects.toml（独立登记），按 ID 和仓库地址匹配。身份或来源不明、读取或校验失败、
+# 版本越界时相关项记「待确认」，越界提示评估迁移。不读开发稿或自行回退。本仓没有固定回退。
+[standards.guixia.rules]
+naming = "docs/project-naming.md"            # 正式名称、图样替代文本、项目关系及 About
+readme = "docs/project-readme.md"            # 编辑或审查根首页、改变首页输出的配置或生成逻辑
+attribution = "docs/personal-attribution.md" # 个人署名、许可中的署名及历史引文
+versioning = "docs/project-versioning.md"    # 各品牌正式成果 rN 的分配、发布和审查，不含设计稿及图标稿次
+review = "docs/project-standard.md"         # 专项审查的通用判定、证据与例外处理
+adoption = "docs/adoption.md"                # 调整采用范围、版本或验证接入
+# 完整首页审查同时取 readme、naming、attribution。单项任务按实际影响选择，任务扩展时再补读。
+# 首页和看板仅由印夏 index 生成。保留旧锚点、固定图样与历史原文，授权范围和选版仍由许可人确认。

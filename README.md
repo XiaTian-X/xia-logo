@@ -8,6 +8,8 @@
 
 ### 夏 Xià
 
+> 下载限于许可范围内的展示、获准的头像或项目用途。 [使用声明](#yinxia-usage-notice)
+
 <a href="xia/latest/xia-primary-latest.svg"><img src="xia/latest/xia-primary-latest.svg" alt="夏 Xià" height="200"></a>
 
 - 角色：母品牌 · 系列：夏 Xià
@@ -20,6 +22,8 @@
 
 ### 规夏 GuīXià
 
+> 下载限于许可范围内的展示、获准的头像或项目用途。 [使用声明](#yinxia-usage-notice)
+
 <a href="guixia/latest/guixia-primary-latest.svg"><img src="guixia/latest/guixia-primary-latest.svg" alt="规夏 GuīXià" height="200"></a>
 
 - 角色：子品牌 · 系列：夏 Xià
@@ -30,6 +34,8 @@
 <a name="梦夏-mèng-xià"></a>
 
 ### 梦夏 MèngXià
+
+> 下载限于许可范围内的展示、获准的头像或项目用途。 [使用声明](#yinxia-usage-notice)
 
 <a href="mengxia/latest/mengxia-primary-latest.svg"><img src="mengxia/latest/mengxia-primary-latest.svg" alt="梦夏 MèngXià" height="200"></a>
 
@@ -42,6 +48,8 @@
 
 ### 幕夏 MùXià
 
+> 下载限于许可范围内的展示、获准的头像或项目用途。 [使用声明](#yinxia-usage-notice)
+
 <a href="muxia/latest/muxia-primary-latest.svg"><img src="muxia/latest/muxia-primary-latest.svg" alt="幕夏 MùXià" height="200"></a>
 
 - 角色：子品牌 · 系列：夏 Xià
@@ -53,6 +61,8 @@
 
 ### 同夏 TóngXià
 
+> 下载限于许可范围内的展示、获准的头像或项目用途。 [使用声明](#yinxia-usage-notice)
+
 <a href="tongxia/latest/tongxia-primary-latest.svg"><img src="tongxia/latest/tongxia-primary-latest.svg" alt="同夏 TóngXià" height="200"></a>
 
 - 角色：子品牌 · 系列：夏 Xià
@@ -63,6 +73,8 @@
 <a name="养夏-yǎng-xià"></a>
 
 ### 养夏 YǎngXià
+
+> 下载限于许可范围内的展示、获准的头像或项目用途。 [使用声明](#yinxia-usage-notice)
 
 <a href="yangxia/latest/yangxia-primary-latest.svg"><img src="yangxia/latest/yangxia-primary-latest.svg" alt="养夏 YǎngXià" height="200"></a>
 
@@ -78,6 +90,8 @@
 
 ### 印夏 YìnXià
 
+> 下载限于许可范围内的展示、获准的头像或项目用途。 [使用声明](#yinxia-usage-notice)
+
 <a href="yinxia/latest/yinxia-primary-latest.svg"><img src="yinxia/latest/yinxia-primary-latest.svg" alt="印夏 YìnXià" height="200"></a>
 
 - 角色：子品牌 · 系列：夏 Xià
@@ -88,6 +102,8 @@
 <a name="允夏-yǔn-xià"></a>
 
 ### 允夏 YǔnXià
+
+> 下载限于许可范围内的展示、获准的头像或项目用途。 [使用声明](#yinxia-usage-notice)
 
 <a href="yunxia/latest/yunxia-primary-latest.svg"><img src="yunxia/latest/yunxia-primary-latest.svg" alt="允夏 YǔnXià" height="200"></a>
 
@@ -104,6 +120,8 @@
 
 - [LXGW WenKai Medium](https://github.com/lxgw/LxgwWenKai) · [OFL-1.1](https://openfontlicense.org)
 - [Lxgw Pinyin Regular](https://github.com/lxgw/LxgwPinyinFont) · [OFL-1.1](https://openfontlicense.org)
+
+<a name="yinxia-usage-notice"></a>
 
 ## 使用声明
 
