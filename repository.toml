@@ -89,7 +89,8 @@ guixia = "下载限于许可范围内的展示、获准的头像或项目用途�
 [standards.guixia]
 # 取用前先从实际 Git 根读取 origin，核对下方仓库身份（GitHub HTTPS 或 SSH，可省略 .git）。
 # 仅凭目录名或本表不能确认身份。来源不符或无法核实时停止取用，对应项记「待确认」。
-# 仅取本次涉及的规范。仅查状态、设计迭代、预览、导出或按已确认输入离线重建均跳过。
+# 执行前按对象及实际影响（含间接写入）匹配下表。只查状态、记录反馈、预览普通稿次、
+# 导出已有成果或按已确认输入离线重建，未命中时不取清单和正文。变更目标时重判，只补读新增项。
 project_id = "xia-logo"
 repository = "https://github.com/XiaTian-X/xia-logo"
 provider = "https://github.com/XiaTian-X/GuiXia"
@@ -109,5 +110,6 @@ attribution = "docs/personal-attribution.md" # 个人署名、许可中的署名
 versioning = "docs/project-versioning.md"    # 各品牌正式成果 rN 的分配、发布和审查，不含设计稿及图标稿次
 review = "docs/project-standard.md"         # 专项审查的通用判定、证据与例外处理
 adoption = "docs/adoption.md"                # 调整采用范围、版本或验证接入
-# 完整首页审查同时取 readme、naming、attribution。单项任务按实际影响选择，任务扩展时再补读。
+# 预览时只审首页结构取 readme。分配正式 rN 并更新首页，先合并取 versioning 和 readme。
+# 完整首页审查同时取 readme、naming、attribution。其他影响逐项判断，不继承系统仓的采用范围或权限。
 # 首页和看板仅由印夏 index 生成。保留旧锚点、固定图样与历史原文，授权范围和选版仍由许可人确认。
