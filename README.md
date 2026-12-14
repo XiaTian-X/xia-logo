@@ -112,9 +112,15 @@
 - 当前发布：[r1](yunxia/releases/r1/release.md) · [使用指南](yunxia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`yunxia/latest/`](yunxia/latest/)
 
+### 习以成常 DayForge
+
+尚未发布。
+
+- 相关链接：[主仓库](<https://github.com/XiaTian-X/DayForge>)
+
 ## 系列
 
-- [夏 Xià](_series/xia/series.md) · 背书型：母品牌：夏 Xià、子品牌：规夏 GuīXià、子品牌：梦夏 MèngXià、子品牌：幕夏 MùXià、子品牌：同夏 TóngXià、子品牌：养夏 YǎngXià、子品牌：印夏 YìnXià、子品牌：允夏 YǔnXià
+- [夏 Xià](_series/xia/series.md) · 背书型：母品牌：夏 Xià、子品牌：习以成常 DayForge、子品牌：规夏 GuīXià、子品牌：梦夏 MèngXià、子品牌：幕夏 MùXià、子品牌：同夏 TóngXià、子品牌：养夏 YǎngXià、子品牌：印夏 YìnXià、子品牌：允夏 YǔnXià
 
 ## 标志所用字体
 

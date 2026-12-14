@@ -40,6 +40,7 @@ yunxia = "YǔnXià"
 yangxia = "YǎngXià"
 muxia = "MùXià"
 guixia = "GuīXià"
+dayforge = "DayForge"
 
 # 旧版品牌标题的 GitHub 锚点。保留分写时期的外部链接，生成首页前请更新印夏。
 [readme.legacy_anchors]
@@ -64,6 +65,7 @@ xia = [{ label = "GitHub 个人主页", url = "https://github.com/XiaTian-X" }]
 mengxia = [{ label = "主仓库", url = "https://github.com/XiaTian-X/MengXia" }]
 muxia = [{ label = "主仓库", url = "https://github.com/XiaTian-X/MuXia" }]
 guixia = [{ label = "主仓库", url = "https://github.com/XiaTian-X/GuiXia" }]
+dayforge = [{ label = "主仓库", url = "https://github.com/XiaTian-X/DayForge" }]
 tongxia = [{ label = "主仓库", url = "https://github.com/XiaTian-X/TongXia" }]
 yangxia = [{ label = "主仓库", url = "https://github.com/XiaTian-X/YangXia" }]
 yinxia = [{ label = "主仓库", url = "https://github.com/XiaTian-X/YinXia" }]
