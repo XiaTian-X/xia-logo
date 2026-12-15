@@ -38,6 +38,12 @@ clay_mist = "#C49A7E"
 bronze_sand = "#B88464"
 roasted_bronze = "#9E5A38"
 iron_hearth = "#6B200E"
+# D-v025：主题色靛（用户 2026-12-15 选定），五阶沿笔顺由浅入深；indigo_5 兼作文字色，“夏”圆印用母品牌朱橙 vermilion
+indigo_1 = "#DBE6F3"
+indigo_2 = "#A1B5D8"
+indigo_3 = "#657EB9"
+indigo_4 = "#3A4E8C"
+indigo_5 = "#1B2755"
 
 [color_modes]
 modes = ["color", "mono", "reversed"]
@@ -63,6 +69,11 @@ clay_mist = "#000000"
 bronze_sand = "#000000"
 roasted_bronze = "#000000"
 iron_hearth = "#000000"
+indigo_1 = "#000000"
+indigo_2 = "#000000"
+indigo_3 = "#000000"
+indigo_4 = "#000000"
+indigo_5 = "#000000"
 [color_modes.reversed]
 vermilion = "#FFFFFF"
 paper = "#000000"
@@ -85,6 +96,11 @@ clay_mist = "#FFFFFF"
 bronze_sand = "#FFFFFF"
 roasted_bronze = "#FFFFFF"
 iron_hearth = "#FFFFFF"
+indigo_1 = "#FFFFFF"
+indigo_2 = "#FFFFFF"
+indigo_3 = "#FFFFFF"
+indigo_4 = "#FFFFFF"
+indigo_5 = "#FFFFFF"
 
 [fonts]
 used = ["lxgw-wenkai-medium", "lxgw-pinyin-regular"]
