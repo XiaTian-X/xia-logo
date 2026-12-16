@@ -18,6 +18,16 @@
 - 当前发布：[r2](xia/releases/r2/release.md) · [使用指南](xia/releases/r2/guide.md)
 - 固定地址（始终指向当前发布）：[`xia/latest/`](xia/latest/)
 
+### 习以成常 DayForge
+
+<a href="dayforge/latest/dayforge-primary-latest.svg"><img src="dayforge/latest/dayforge-primary-latest.svg" alt="习以成常 DayForge" height="200"></a>
+
+- 角色：子品牌 · 系列：夏 Xià
+- 标语：不止为正，习以成常 · KeepTrue, DayForge · Bù zhǐ wéi zhèng, xí yǐ chéng cháng
+- 相关链接：[主仓库](<https://github.com/XiaTian-X/DayForge>)
+- 当前发布：[r1](dayforge/releases/r1/release.md) · [使用指南](dayforge/releases/r1/guide.md)
+- 固定地址（始终指向当前发布）：[`dayforge/latest/`](dayforge/latest/)
+
 <a name="规夏-guī-xià"></a>
 
 ### 规夏 GuīXià
@@ -111,12 +121,6 @@
 - 相关链接：[主仓库](<https://github.com/XiaTian-X/YunXia>) · [协议仓库](<https://github.com/XiaTian-X/YunXia-Agreements>)
 - 当前发布：[r1](yunxia/releases/r1/release.md) · [使用指南](yunxia/releases/r1/guide.md)
 - 固定地址（始终指向当前发布）：[`yunxia/latest/`](yunxia/latest/)
-
-### 习以成常 DayForge
-
-尚未发布。
-
-- 相关链接：[主仓库](<https://github.com/XiaTian-X/DayForge>)
 
 ## 系列
 
