@@ -21,12 +21,14 @@
 <a href="xia/latest/xia-primary-latest.svg"><img src="xia/latest/xia-primary-latest.svg" alt="夏 Xià" height="200"></a>
 
 <table>
-<tr><td nowrap><b>角色</b></td><td>母品牌 · 系列：夏 Xià</td></tr>
+<tr><td nowrap><b>品牌</b></td><td>母品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
 <tr><td nowrap><b>用途</b></td><td>此标志也用作个人社交平台的头像。</td></tr>
-<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X">GitHub 个人主页</a></td></tr>
-<tr><td nowrap><b>当前发布</b></td><td><a href="xia/releases/r2/release.md">r2</a> · <a href="xia/releases/r2/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>固定地址</b></td><td><a href="xia/latest/"><code>xia/latest/</code></a>（始终指向当前发布）</td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="xia/releases/r2/release.md">r2</a> · <a href="xia/releases/r2/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>取用</b></td><td><a href="xia/latest/xia-primary-latest.svg">彩色</a> · <a href="xia/latest/xia-primary-mono-latest.svg">单色</a> · <a href="xia/latest/xia-primary-reversed-latest.svg">反白</a> · <a href="xia/latest/">全部 <code>latest/</code></a></td></tr>
+<tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X">GitHub 个人主页</a></td></tr>
 </table>
+
+---
 
 <a name="brand-dayforge"></a>
 
@@ -42,16 +44,18 @@
 </picture>
 
 <table>
-<tr><td nowrap><b>角色</b></td><td>子品牌 · 系列：夏 Xià</td></tr>
-<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X/DayForge">主仓库</a></td></tr>
-<tr><td nowrap><b>当前发布</b></td><td><a href="dayforge/releases/r1/release.md">r1</a> · <a href="dayforge/releases/r1/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>固定地址</b></td><td><a href="dayforge/latest/"><code>dayforge/latest/</code></a>（始终指向当前发布）</td></tr>
+<tr><td colspan="2" align="center"><a href="dayforge/latest/dayforge-primary-latest.svg"><img src="dayforge/latest/dayforge-primary-latest.svg" alt="习以成常 DayForge" height="96"></a><br><sub>主版原件 · 点击打开 SVG</sub></td></tr>
+<tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
+<tr><td nowrap><b>标语</b></td><td><b>不止为正，习以成常</b><br>KeepTrue, DayForge<br><sub>Bù zhǐ wéi zhèng, xí yǐ chéng cháng</sub></td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="dayforge/releases/r1/release.md">r1</a> · <a href="dayforge/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>取用</b></td><td><a href="dayforge/latest/dayforge-primary-latest.svg">彩色</a> · <a href="dayforge/latest/dayforge-primary-mono-latest.svg">单色</a> · <a href="dayforge/latest/dayforge-primary-reversed-latest.svg">反白</a> · <a href="dayforge/latest/">全部 <code>latest/</code></a></td></tr>
+<tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/DayForge">主仓库</a></td></tr>
+<tr><td nowrap><b>应用图标</b></td><td><a href="dayforge/latest/dayforge-icon-001-app-latest.svg"><img src="dayforge/latest/dayforge-icon-001-app-latest.svg" alt="App 图标" height="64"></a><br><a href="dayforge/latest/dayforge-icon-001-app-latest.svg">App 图标</a><br><sub>App 图标、网站图标、社交头像<br>v001 · <a href="dayforge/icons/001-app/icon.md">说明</a></sub></td></tr>
+<tr><td nowrap rowspan="2"><b>动态标志</b></td><td><a href="dayforge/latest/dayforge-motion-001-zheng-latest.svg"><img src="dayforge/latest/dayforge-motion-001-zheng-latest.svg" alt="不止为正（正字）" height="64"></a><br><a href="dayforge/latest/dayforge-motion-001-zheng-latest.svg">不止为正（正字）</a><br><sub>v001 · <a href="dayforge/motions/001-zheng/motion.md">说明</a></sub></td></tr>
+<tr><td><a href="dayforge/latest/dayforge-motion-002-lockup-latest.svg"><img src="dayforge/latest/dayforge-motion-002-lockup-latest.svg" alt="不止为正（组合版）" height="64"></a><br><a href="dayforge/latest/dayforge-motion-002-lockup-latest.svg">不止为正（组合版）</a><br><sub>v001 · <a href="dayforge/motions/002-lockup/motion.md">说明</a></sub></td></tr>
 </table>
 
-<table>
-<tr><td align="center"><a href="dayforge/latest/dayforge-icon-001-app-latest.svg"><img src="dayforge/latest/dayforge-icon-001-app-latest.svg" alt="App 图标" height="80"></a></td><td align="center"><a href="dayforge/latest/dayforge-motion-001-zheng-latest.svg"><img src="dayforge/latest/dayforge-motion-001-zheng-latest.svg" alt="不止为正（正字）" height="100"></a></td><td align="center"><a href="dayforge/latest/dayforge-motion-002-lockup-latest.svg"><img src="dayforge/latest/dayforge-motion-002-lockup-latest.svg" alt="不止为正（组合版）" height="100"></a></td></tr>
-<tr><td align="center"><sub><a href="dayforge/latest/dayforge-icon-001-app-latest.svg">App 图标</a><br>App 图标、网站图标、社交头像</sub></td><td align="center"><sub>动态标志<br><a href="dayforge/latest/dayforge-motion-001-zheng-latest.svg">不止为正（正字）</a></sub></td><td align="center"><sub>动态标志<br><a href="dayforge/latest/dayforge-motion-002-lockup-latest.svg">不止为正（组合版）</a></sub></td></tr>
-</table>
+---
 
 <a name="brand-guixia"></a>
 
@@ -64,11 +68,13 @@
 <a href="guixia/latest/guixia-primary-latest.svg"><img src="guixia/latest/guixia-primary-latest.svg" alt="规夏 GuīXià" height="200"></a>
 
 <table>
-<tr><td nowrap><b>角色</b></td><td>子品牌 · 系列：夏 Xià</td></tr>
-<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X/GuiXia">主仓库</a></td></tr>
-<tr><td nowrap><b>当前发布</b></td><td><a href="guixia/releases/r1/release.md">r1</a> · <a href="guixia/releases/r1/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>固定地址</b></td><td><a href="guixia/latest/"><code>guixia/latest/</code></a>（始终指向当前发布）</td></tr>
+<tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="guixia/releases/r1/release.md">r1</a> · <a href="guixia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>取用</b></td><td><a href="guixia/latest/guixia-primary-latest.svg">彩色</a> · <a href="guixia/latest/guixia-primary-mono-latest.svg">单色</a> · <a href="guixia/latest/guixia-primary-reversed-latest.svg">反白</a> · <a href="guixia/latest/">全部 <code>latest/</code></a></td></tr>
+<tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/GuiXia">主仓库</a></td></tr>
 </table>
+
+---
 
 <a name="brand-mengxia"></a>
 
@@ -81,11 +87,13 @@
 <a href="mengxia/latest/mengxia-primary-latest.svg"><img src="mengxia/latest/mengxia-primary-latest.svg" alt="梦夏 MèngXià" height="200"></a>
 
 <table>
-<tr><td nowrap><b>角色</b></td><td>子品牌 · 系列：夏 Xià</td></tr>
-<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X/MengXia">主仓库</a></td></tr>
-<tr><td nowrap><b>当前发布</b></td><td><a href="mengxia/releases/r1/release.md">r1</a> · <a href="mengxia/releases/r1/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>固定地址</b></td><td><a href="mengxia/latest/"><code>mengxia/latest/</code></a>（始终指向当前发布）</td></tr>
+<tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="mengxia/releases/r1/release.md">r1</a> · <a href="mengxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>取用</b></td><td><a href="mengxia/latest/mengxia-primary-latest.svg">彩色</a> · <a href="mengxia/latest/mengxia-primary-mono-latest.svg">单色</a> · <a href="mengxia/latest/mengxia-primary-reversed-latest.svg">反白</a> · <a href="mengxia/latest/">全部 <code>latest/</code></a></td></tr>
+<tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/MengXia">主仓库</a></td></tr>
 </table>
+
+---
 
 <a name="brand-muxia"></a>
 
@@ -98,11 +106,13 @@
 <a href="muxia/latest/muxia-primary-latest.svg"><img src="muxia/latest/muxia-primary-latest.svg" alt="幕夏 MùXià" height="200"></a>
 
 <table>
-<tr><td nowrap><b>角色</b></td><td>子品牌 · 系列：夏 Xià</td></tr>
-<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X/MuXia">主仓库</a></td></tr>
-<tr><td nowrap><b>当前发布</b></td><td><a href="muxia/releases/r1/release.md">r1</a> · <a href="muxia/releases/r1/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>固定地址</b></td><td><a href="muxia/latest/"><code>muxia/latest/</code></a>（始终指向当前发布）</td></tr>
+<tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="muxia/releases/r1/release.md">r1</a> · <a href="muxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>取用</b></td><td><a href="muxia/latest/muxia-primary-latest.svg">彩色</a> · <a href="muxia/latest/muxia-primary-mono-latest.svg">单色</a> · <a href="muxia/latest/muxia-primary-reversed-latest.svg">反白</a> · <a href="muxia/latest/">全部 <code>latest/</code></a></td></tr>
+<tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/MuXia">主仓库</a></td></tr>
 </table>
+
+---
 
 <a name="brand-tongxia"></a>
 
@@ -115,11 +125,13 @@
 <a href="tongxia/latest/tongxia-primary-latest.svg"><img src="tongxia/latest/tongxia-primary-latest.svg" alt="同夏 TóngXià" height="200"></a>
 
 <table>
-<tr><td nowrap><b>角色</b></td><td>子品牌 · 系列：夏 Xià</td></tr>
-<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X/TongXia">主仓库</a></td></tr>
-<tr><td nowrap><b>当前发布</b></td><td><a href="tongxia/releases/r1/release.md">r1</a> · <a href="tongxia/releases/r1/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>固定地址</b></td><td><a href="tongxia/latest/"><code>tongxia/latest/</code></a>（始终指向当前发布）</td></tr>
+<tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="tongxia/releases/r1/release.md">r1</a> · <a href="tongxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>取用</b></td><td><a href="tongxia/latest/tongxia-primary-latest.svg">彩色</a> · <a href="tongxia/latest/tongxia-primary-mono-latest.svg">单色</a> · <a href="tongxia/latest/tongxia-primary-reversed-latest.svg">反白</a> · <a href="tongxia/latest/">全部 <code>latest/</code></a></td></tr>
+<tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/TongXia">主仓库</a></td></tr>
 </table>
+
+---
 
 <a name="brand-yangxia"></a>
 
@@ -132,16 +144,14 @@
 <a href="yangxia/latest/yangxia-primary-latest.svg"><img src="yangxia/latest/yangxia-primary-latest.svg" alt="养夏 YǎngXià" height="200"></a>
 
 <table>
-<tr><td nowrap><b>角色</b></td><td>子品牌 · 系列：夏 Xià</td></tr>
-<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X/YangXia">主仓库</a></td></tr>
-<tr><td nowrap><b>当前发布</b></td><td><a href="yangxia/releases/r1/release.md">r1</a> · <a href="yangxia/releases/r1/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>固定地址</b></td><td><a href="yangxia/latest/"><code>yangxia/latest/</code></a>（始终指向当前发布）</td></tr>
+<tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="yangxia/releases/r1/release.md">r1</a> · <a href="yangxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>取用</b></td><td><a href="yangxia/latest/yangxia-primary-latest.svg">彩色</a> · <a href="yangxia/latest/yangxia-primary-mono-latest.svg">单色</a> · <a href="yangxia/latest/yangxia-primary-reversed-latest.svg">反白</a> · <a href="yangxia/latest/">全部 <code>latest/</code></a></td></tr>
+<tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/YangXia">主仓库</a></td></tr>
+<tr><td nowrap><b>应用图标</b></td><td><a href="yangxia/latest/yangxia-icon-001-app-latest.svg"><img src="yangxia/latest/yangxia-icon-001-app-latest.svg" alt="App 图标" height="64"></a><br><a href="yangxia/latest/yangxia-icon-001-app-latest.svg">App 图标</a><br><sub>v009 · <a href="yangxia/icons/001-app/icon.md">说明</a></sub></td></tr>
 </table>
 
-<table>
-<tr><td align="center"><a href="yangxia/latest/yangxia-icon-001-app-latest.svg"><img src="yangxia/latest/yangxia-icon-001-app-latest.svg" alt="App 图标" height="80"></a></td></tr>
-<tr><td align="center"><sub><a href="yangxia/latest/yangxia-icon-001-app-latest.svg">App 图标</a></sub></td></tr>
-</table>
+---
 
 <a name="brand-yinxia"></a>
 
@@ -154,11 +164,13 @@
 <a href="yinxia/latest/yinxia-primary-latest.svg"><img src="yinxia/latest/yinxia-primary-latest.svg" alt="印夏 YìnXià" height="200"></a>
 
 <table>
-<tr><td nowrap><b>角色</b></td><td>子品牌 · 系列：夏 Xià</td></tr>
-<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X/YinXia">主仓库</a></td></tr>
-<tr><td nowrap><b>当前发布</b></td><td><a href="yinxia/releases/r1/release.md">r1</a> · <a href="yinxia/releases/r1/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>固定地址</b></td><td><a href="yinxia/latest/"><code>yinxia/latest/</code></a>（始终指向当前发布）</td></tr>
+<tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="yinxia/releases/r1/release.md">r1</a> · <a href="yinxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>取用</b></td><td><a href="yinxia/latest/yinxia-primary-latest.svg">彩色</a> · <a href="yinxia/latest/yinxia-primary-mono-latest.svg">单色</a> · <a href="yinxia/latest/yinxia-primary-reversed-latest.svg">反白</a> · <a href="yinxia/latest/">全部 <code>latest/</code></a></td></tr>
+<tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/YinXia">主仓库</a></td></tr>
 </table>
+
+---
 
 <a name="brand-yunxia"></a>
 
@@ -171,10 +183,10 @@
 <a href="yunxia/latest/yunxia-primary-latest.svg"><img src="yunxia/latest/yunxia-primary-latest.svg" alt="允夏 YǔnXià" height="200"></a>
 
 <table>
-<tr><td nowrap><b>角色</b></td><td>子品牌 · 系列：夏 Xià</td></tr>
-<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X/YunXia">主仓库</a> · <a href="https://github.com/XiaTian-X/YunXia-Agreements">协议仓库</a></td></tr>
-<tr><td nowrap><b>当前发布</b></td><td><a href="yunxia/releases/r1/release.md">r1</a> · <a href="yunxia/releases/r1/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>固定地址</b></td><td><a href="yunxia/latest/"><code>yunxia/latest/</code></a>（始终指向当前发布）</td></tr>
+<tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="yunxia/releases/r1/release.md">r1</a> · <a href="yunxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>取用</b></td><td><a href="yunxia/latest/yunxia-primary-latest.svg">彩色</a> · <a href="yunxia/latest/yunxia-primary-mono-latest.svg">单色</a> · <a href="yunxia/latest/yunxia-primary-reversed-latest.svg">反白</a> · <a href="yunxia/latest/">全部 <code>latest/</code></a></td></tr>
+<tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/YunXia">主仓库</a> · <a href="https://github.com/XiaTian-X/YunXia-Agreements">协议仓库</a></td></tr>
 </table>
 
 ## 系列
