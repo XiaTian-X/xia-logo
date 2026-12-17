@@ -1,0 +1,12 @@
+# 应用图标元数据（唯一事实来源），由 ./logo icon 命令维护，请勿手改
+[icon]
+name = "avatar"
+title = "头像"
+created = "2026-12-17"
+uses = ["avatar"]
+
+[state]
+release = "r3"
+selected = "v001"
+pending = ""
+updated = "2026-12-17"

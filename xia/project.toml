@@ -6,11 +6,11 @@ client = "Myself"
 created = "2026-10-29"
 
 [state]
-stage = "delivered"
+stage = "releasing"
 selected_direction = "C"
-selected_version = "C-v009"
-current_release = "r2"
-updated = "2026-10-29"
+selected_version = "C-v010"
+current_release = "r3"
+updated = "2026-12-17"
 
 [palette]
 # 定色（2026-10-29）：朱文印风格，朱橙为标志色，宣纸色为头像等底色

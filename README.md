@@ -18,14 +18,22 @@
 
 > 下载限于许可范围内的展示、获准的头像或项目用途。 [使用声明](#yinxia-usage-notice)
 
-<a href="xia/latest/xia-primary-latest.svg"><img src="xia/latest/xia-primary-latest.svg" alt="夏 Xià" height="200"></a>
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="xia/latest/xia-card-narrow-dark-latest.svg">
+  <source media="(max-width: 640px)" srcset="xia/latest/xia-card-narrow-latest.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="xia/latest/xia-card-dark-latest.svg">
+  <img src="xia/latest/xia-card-latest.svg" alt="夏 Xià 宣传图" width="100%">
+</picture>
 
 <table>
+<tr><td colspan="2" align="center"><a href="xia/latest/xia-primary-latest.svg"><img src="xia/latest/xia-primary-latest.svg" alt="夏 Xià" height="96"></a><br><sub>主版原件 · 点击打开 SVG（上方为宣传图，不是标志组合）</sub></td></tr>
 <tr><td nowrap><b>品牌</b></td><td>母品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
 <tr><td nowrap><b>用途</b></td><td>此标志也用作个人社交平台的头像。</td></tr>
-<tr><td nowrap><b>发布</b></td><td><a href="xia/releases/r2/release.md">r2</a> · <a href="xia/releases/r2/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>标语</b></td><td><b>源于一夏&nbsp; 众创未来</b><br><sub>Yuán yú yī Xià&nbsp; zhòng chuàng wèi lái</sub></td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="xia/releases/r3/release.md">r3</a> · <a href="xia/releases/r3/guide.md">使用指南</a></td></tr>
 <tr><td nowrap><b>取用</b></td><td><a href="xia/latest/xia-primary-latest.svg">彩色</a> · <a href="xia/latest/xia-primary-mono-latest.svg">单色</a> · <a href="xia/latest/xia-primary-reversed-latest.svg">反白</a> · <a href="xia/latest/">全部 <code>latest/</code></a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X">GitHub 个人主页</a></td></tr>
+<tr><td nowrap><b>应用图标</b></td><td><a href="xia/latest/xia-icon-001-avatar-latest.svg"><img src="xia/latest/xia-icon-001-avatar-latest.svg" alt="头像" height="64"></a><br><a href="xia/latest/xia-icon-001-avatar-latest.svg">头像</a><br><sub>社交头像<br>v001 · <a href="xia/icons/001-avatar/icon.md">说明</a></sub></td></tr>
 </table>
 
 ---
