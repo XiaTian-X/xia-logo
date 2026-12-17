@@ -20,7 +20,12 @@
 
 ### 习以成常 DayForge
 
-<a href="dayforge/latest/dayforge-primary-latest.svg"><img src="dayforge/latest/dayforge-primary-latest.svg" alt="习以成常 DayForge" height="200"></a>
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="dayforge/latest/dayforge-card-narrow-dark-latest.svg">
+  <source media="(max-width: 640px)" srcset="dayforge/latest/dayforge-card-narrow-latest.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="dayforge/latest/dayforge-card-dark-latest.svg">
+  <img src="dayforge/latest/dayforge-card-latest.svg" alt="习以成常 DayForge · 不止为正，习以成常" width="100%">
+</picture>
 
 - 角色：子品牌 · 系列：夏 Xià
 - 标语：不止为正，习以成常 · KeepTrue, DayForge · Bù zhǐ wéi zhèng, xí yǐ chéng cháng

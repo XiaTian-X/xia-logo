@@ -86,6 +86,13 @@ yangxia = "下载限于许可范围内的展示、获准的头像或项目用途
 muxia = "下载限于许可范围内的展示、获准的头像或项目用途。"
 guixia = "下载限于许可范围内的展示、获准的头像或项目用途。"
 
+# 首页展示卡：组合标志、朱色短线与登记的标语，取代头图和标语图。
+[readme.card.dayforge]
+layout = "center"
+fonts = { "中文" = "lxgw-wenkai-medium", "英文" = "lxgw-wenkai-medium", "拼音" = "lxgw-pinyin-regular" }
+light = { background = "paper", rule = "vermilion", text = ["indigo_5", "indigo_4", "indigo_3"] }
+dark = { background = "indigo_5", rule = "vermilion", text = ["indigo_1", "indigo_2", "indigo_2"] }
+
 # 本仓独立采用规夏。单独打开时，请显式让 Agent 读取以下两表及注释。
 [standards.guixia]
 # 取用前先从实际 Git 根读取 origin，核对下方仓库身份（GitHub HTTPS 或 SSH，可省略 .git）。
