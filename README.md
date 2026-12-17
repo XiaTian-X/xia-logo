@@ -6,19 +6,33 @@
 
 ## 品牌
 
+<table>
+<tr><td align="center" width="33%"><a href="#brand-xia"><img src="xia/latest/xia-primary-latest.svg" alt="夏 Xià" height="56"></a><br><a href="#brand-xia">夏 Xià</a></td><td align="center" width="33%"><a href="#brand-dayforge"><img src="dayforge/latest/dayforge-primary-latest.svg" alt="习以成常 DayForge" height="56"></a><br><a href="#brand-dayforge">习以成常 DayForge</a></td><td align="center" width="33%"><a href="#brand-guixia"><img src="guixia/latest/guixia-primary-latest.svg" alt="规夏 GuīXià" height="56"></a><br><a href="#brand-guixia">规夏 GuīXià</a></td></tr>
+<tr><td align="center" width="33%"><a href="#brand-mengxia"><img src="mengxia/latest/mengxia-primary-latest.svg" alt="梦夏 MèngXià" height="56"></a><br><a href="#brand-mengxia">梦夏 MèngXià</a></td><td align="center" width="33%"><a href="#brand-muxia"><img src="muxia/latest/muxia-primary-latest.svg" alt="幕夏 MùXià" height="56"></a><br><a href="#brand-muxia">幕夏 MùXià</a></td><td align="center" width="33%"><a href="#brand-tongxia"><img src="tongxia/latest/tongxia-primary-latest.svg" alt="同夏 TóngXià" height="56"></a><br><a href="#brand-tongxia">同夏 TóngXià</a></td></tr>
+<tr><td align="center" width="33%"><a href="#brand-yangxia"><img src="yangxia/latest/yangxia-primary-latest.svg" alt="养夏 YǎngXià" height="56"></a><br><a href="#brand-yangxia">养夏 YǎngXià</a></td><td align="center" width="33%"><a href="#brand-yinxia"><img src="yinxia/latest/yinxia-primary-latest.svg" alt="印夏 YìnXià" height="56"></a><br><a href="#brand-yinxia">印夏 YìnXià</a></td><td align="center" width="33%"><a href="#brand-yunxia"><img src="yunxia/latest/yunxia-primary-latest.svg" alt="允夏 YǔnXià" height="56"></a><br><a href="#brand-yunxia">允夏 YǔnXià</a></td></tr>
+</table>
+
+<a name="brand-xia"></a>
+
 ### 夏 Xià
 
 > 下载限于许可范围内的展示、获准的头像或项目用途。 [使用声明](#yinxia-usage-notice)
 
 <a href="xia/latest/xia-primary-latest.svg"><img src="xia/latest/xia-primary-latest.svg" alt="夏 Xià" height="200"></a>
 
-- 角色：母品牌 · 系列：夏 Xià
-- 用途：此标志也用作个人社交平台的头像。
-- 相关链接：[GitHub 个人主页](<https://github.com/XiaTian-X>)
-- 当前发布：[r2](xia/releases/r2/release.md) · [使用指南](xia/releases/r2/guide.md)
-- 固定地址（始终指向当前发布）：[`xia/latest/`](xia/latest/)
+<table>
+<tr><td nowrap><b>角色</b></td><td>母品牌 · 系列：夏 Xià</td></tr>
+<tr><td nowrap><b>用途</b></td><td>此标志也用作个人社交平台的头像。</td></tr>
+<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X">GitHub 个人主页</a></td></tr>
+<tr><td nowrap><b>当前发布</b></td><td><a href="xia/releases/r2/release.md">r2</a> · <a href="xia/releases/r2/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>固定地址</b></td><td><a href="xia/latest/"><code>xia/latest/</code></a>（始终指向当前发布）</td></tr>
+</table>
+
+<a name="brand-dayforge"></a>
 
 ### 习以成常 DayForge
+
+> 下载限于许可范围内的展示、获准的头像或项目用途。 [使用声明](#yinxia-usage-notice)
 
 <picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="dayforge/latest/dayforge-card-narrow-dark-latest.svg">
@@ -27,17 +41,19 @@
   <img src="dayforge/latest/dayforge-card-latest.svg" alt="习以成常 DayForge · 不止为正，习以成常" width="100%">
 </picture>
 
-- 角色：子品牌 · 系列：夏 Xià
-- 标语：不止为正，习以成常 · KeepTrue, DayForge · Bù zhǐ wéi zhèng, xí yǐ chéng cháng
-- 相关链接：[主仓库](<https://github.com/XiaTian-X/DayForge>)
-- 当前发布：[r1](dayforge/releases/r1/release.md) · [使用指南](dayforge/releases/r1/guide.md)
-- 固定地址（始终指向当前发布）：[`dayforge/latest/`](dayforge/latest/)
-- 应用图标：[App 图标](dayforge/latest/dayforge-icon-001-app-latest.svg)（App 图标、网站图标、社交头像）
-- 动态标志：[不止为正（正字）](dayforge/latest/dayforge-motion-001-zheng-latest.svg)、[不止为正（组合版）](dayforge/latest/dayforge-motion-002-lockup-latest.svg)
+<table>
+<tr><td nowrap><b>角色</b></td><td>子品牌 · 系列：夏 Xià</td></tr>
+<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X/DayForge">主仓库</a></td></tr>
+<tr><td nowrap><b>当前发布</b></td><td><a href="dayforge/releases/r1/release.md">r1</a> · <a href="dayforge/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>固定地址</b></td><td><a href="dayforge/latest/"><code>dayforge/latest/</code></a>（始终指向当前发布）</td></tr>
+</table>
 
-<a href="dayforge/latest/dayforge-icon-001-app-latest.svg"><img src="dayforge/latest/dayforge-icon-001-app-latest.svg" alt="App 图标" height="64"></a>
+<table>
+<tr><td align="center"><a href="dayforge/latest/dayforge-icon-001-app-latest.svg"><img src="dayforge/latest/dayforge-icon-001-app-latest.svg" alt="App 图标" height="80"></a></td><td align="center"><a href="dayforge/latest/dayforge-motion-001-zheng-latest.svg"><img src="dayforge/latest/dayforge-motion-001-zheng-latest.svg" alt="不止为正（正字）" height="100"></a></td><td align="center"><a href="dayforge/latest/dayforge-motion-002-lockup-latest.svg"><img src="dayforge/latest/dayforge-motion-002-lockup-latest.svg" alt="不止为正（组合版）" height="100"></a></td></tr>
+<tr><td align="center"><sub><a href="dayforge/latest/dayforge-icon-001-app-latest.svg">App 图标</a><br>App 图标、网站图标、社交头像</sub></td><td align="center"><sub>动态标志<br><a href="dayforge/latest/dayforge-motion-001-zheng-latest.svg">不止为正（正字）</a></sub></td><td align="center"><sub>动态标志<br><a href="dayforge/latest/dayforge-motion-002-lockup-latest.svg">不止为正（组合版）</a></sub></td></tr>
+</table>
 
-<a href="dayforge/latest/dayforge-motion-001-zheng-latest.svg"><img src="dayforge/latest/dayforge-motion-001-zheng-latest.svg" alt="不止为正（正字）" height="120"></a> <a href="dayforge/latest/dayforge-motion-002-lockup-latest.svg"><img src="dayforge/latest/dayforge-motion-002-lockup-latest.svg" alt="不止为正（组合版）" height="120"></a>
+<a name="brand-guixia"></a>
 
 <a name="规夏-guī-xià"></a>
 
@@ -47,10 +63,14 @@
 
 <a href="guixia/latest/guixia-primary-latest.svg"><img src="guixia/latest/guixia-primary-latest.svg" alt="规夏 GuīXià" height="200"></a>
 
-- 角色：子品牌 · 系列：夏 Xià
-- 相关链接：[主仓库](<https://github.com/XiaTian-X/GuiXia>)
-- 当前发布：[r1](guixia/releases/r1/release.md) · [使用指南](guixia/releases/r1/guide.md)
-- 固定地址（始终指向当前发布）：[`guixia/latest/`](guixia/latest/)
+<table>
+<tr><td nowrap><b>角色</b></td><td>子品牌 · 系列：夏 Xià</td></tr>
+<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X/GuiXia">主仓库</a></td></tr>
+<tr><td nowrap><b>当前发布</b></td><td><a href="guixia/releases/r1/release.md">r1</a> · <a href="guixia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>固定地址</b></td><td><a href="guixia/latest/"><code>guixia/latest/</code></a>（始终指向当前发布）</td></tr>
+</table>
+
+<a name="brand-mengxia"></a>
 
 <a name="梦夏-mèng-xià"></a>
 
@@ -60,10 +80,14 @@
 
 <a href="mengxia/latest/mengxia-primary-latest.svg"><img src="mengxia/latest/mengxia-primary-latest.svg" alt="梦夏 MèngXià" height="200"></a>
 
-- 角色：子品牌 · 系列：夏 Xià
-- 相关链接：[主仓库](<https://github.com/XiaTian-X/MengXia>)
-- 当前发布：[r1](mengxia/releases/r1/release.md) · [使用指南](mengxia/releases/r1/guide.md)
-- 固定地址（始终指向当前发布）：[`mengxia/latest/`](mengxia/latest/)
+<table>
+<tr><td nowrap><b>角色</b></td><td>子品牌 · 系列：夏 Xià</td></tr>
+<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X/MengXia">主仓库</a></td></tr>
+<tr><td nowrap><b>当前发布</b></td><td><a href="mengxia/releases/r1/release.md">r1</a> · <a href="mengxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>固定地址</b></td><td><a href="mengxia/latest/"><code>mengxia/latest/</code></a>（始终指向当前发布）</td></tr>
+</table>
+
+<a name="brand-muxia"></a>
 
 <a name="幕夏-mù-xià"></a>
 
@@ -73,10 +97,14 @@
 
 <a href="muxia/latest/muxia-primary-latest.svg"><img src="muxia/latest/muxia-primary-latest.svg" alt="幕夏 MùXià" height="200"></a>
 
-- 角色：子品牌 · 系列：夏 Xià
-- 相关链接：[主仓库](<https://github.com/XiaTian-X/MuXia>)
-- 当前发布：[r1](muxia/releases/r1/release.md) · [使用指南](muxia/releases/r1/guide.md)
-- 固定地址（始终指向当前发布）：[`muxia/latest/`](muxia/latest/)
+<table>
+<tr><td nowrap><b>角色</b></td><td>子品牌 · 系列：夏 Xià</td></tr>
+<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X/MuXia">主仓库</a></td></tr>
+<tr><td nowrap><b>当前发布</b></td><td><a href="muxia/releases/r1/release.md">r1</a> · <a href="muxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>固定地址</b></td><td><a href="muxia/latest/"><code>muxia/latest/</code></a>（始终指向当前发布）</td></tr>
+</table>
+
+<a name="brand-tongxia"></a>
 
 <a name="同夏-tóng-xià"></a>
 
@@ -86,10 +114,14 @@
 
 <a href="tongxia/latest/tongxia-primary-latest.svg"><img src="tongxia/latest/tongxia-primary-latest.svg" alt="同夏 TóngXià" height="200"></a>
 
-- 角色：子品牌 · 系列：夏 Xià
-- 相关链接：[主仓库](<https://github.com/XiaTian-X/TongXia>)
-- 当前发布：[r1](tongxia/releases/r1/release.md) · [使用指南](tongxia/releases/r1/guide.md)
-- 固定地址（始终指向当前发布）：[`tongxia/latest/`](tongxia/latest/)
+<table>
+<tr><td nowrap><b>角色</b></td><td>子品牌 · 系列：夏 Xià</td></tr>
+<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X/TongXia">主仓库</a></td></tr>
+<tr><td nowrap><b>当前发布</b></td><td><a href="tongxia/releases/r1/release.md">r1</a> · <a href="tongxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>固定地址</b></td><td><a href="tongxia/latest/"><code>tongxia/latest/</code></a>（始终指向当前发布）</td></tr>
+</table>
+
+<a name="brand-yangxia"></a>
 
 <a name="养夏-yǎng-xià"></a>
 
@@ -99,13 +131,19 @@
 
 <a href="yangxia/latest/yangxia-primary-latest.svg"><img src="yangxia/latest/yangxia-primary-latest.svg" alt="养夏 YǎngXià" height="200"></a>
 
-- 角色：子品牌 · 系列：夏 Xià
-- 相关链接：[主仓库](<https://github.com/XiaTian-X/YangXia>)
-- 当前发布：[r1](yangxia/releases/r1/release.md) · [使用指南](yangxia/releases/r1/guide.md)
-- 固定地址（始终指向当前发布）：[`yangxia/latest/`](yangxia/latest/)
-- 应用图标：[App 图标](yangxia/latest/yangxia-icon-001-app-latest.svg)
+<table>
+<tr><td nowrap><b>角色</b></td><td>子品牌 · 系列：夏 Xià</td></tr>
+<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X/YangXia">主仓库</a></td></tr>
+<tr><td nowrap><b>当前发布</b></td><td><a href="yangxia/releases/r1/release.md">r1</a> · <a href="yangxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>固定地址</b></td><td><a href="yangxia/latest/"><code>yangxia/latest/</code></a>（始终指向当前发布）</td></tr>
+</table>
 
-<a href="yangxia/latest/yangxia-icon-001-app-latest.svg"><img src="yangxia/latest/yangxia-icon-001-app-latest.svg" alt="App 图标" height="64"></a>
+<table>
+<tr><td align="center"><a href="yangxia/latest/yangxia-icon-001-app-latest.svg"><img src="yangxia/latest/yangxia-icon-001-app-latest.svg" alt="App 图标" height="80"></a></td></tr>
+<tr><td align="center"><sub><a href="yangxia/latest/yangxia-icon-001-app-latest.svg">App 图标</a></sub></td></tr>
+</table>
+
+<a name="brand-yinxia"></a>
 
 <a name="印夏-yìn-xià"></a>
 
@@ -115,10 +153,14 @@
 
 <a href="yinxia/latest/yinxia-primary-latest.svg"><img src="yinxia/latest/yinxia-primary-latest.svg" alt="印夏 YìnXià" height="200"></a>
 
-- 角色：子品牌 · 系列：夏 Xià
-- 相关链接：[主仓库](<https://github.com/XiaTian-X/YinXia>)
-- 当前发布：[r1](yinxia/releases/r1/release.md) · [使用指南](yinxia/releases/r1/guide.md)
-- 固定地址（始终指向当前发布）：[`yinxia/latest/`](yinxia/latest/)
+<table>
+<tr><td nowrap><b>角色</b></td><td>子品牌 · 系列：夏 Xià</td></tr>
+<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X/YinXia">主仓库</a></td></tr>
+<tr><td nowrap><b>当前发布</b></td><td><a href="yinxia/releases/r1/release.md">r1</a> · <a href="yinxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>固定地址</b></td><td><a href="yinxia/latest/"><code>yinxia/latest/</code></a>（始终指向当前发布）</td></tr>
+</table>
+
+<a name="brand-yunxia"></a>
 
 <a name="允夏-yǔn-xià"></a>
 
@@ -128,14 +170,20 @@
 
 <a href="yunxia/latest/yunxia-primary-latest.svg"><img src="yunxia/latest/yunxia-primary-latest.svg" alt="允夏 YǔnXià" height="200"></a>
 
-- 角色：子品牌 · 系列：夏 Xià
-- 相关链接：[主仓库](<https://github.com/XiaTian-X/YunXia>) · [协议仓库](<https://github.com/XiaTian-X/YunXia-Agreements>)
-- 当前发布：[r1](yunxia/releases/r1/release.md) · [使用指南](yunxia/releases/r1/guide.md)
-- 固定地址（始终指向当前发布）：[`yunxia/latest/`](yunxia/latest/)
+<table>
+<tr><td nowrap><b>角色</b></td><td>子品牌 · 系列：夏 Xià</td></tr>
+<tr><td nowrap><b>相关链接</b></td><td><a href="https://github.com/XiaTian-X/YunXia">主仓库</a> · <a href="https://github.com/XiaTian-X/YunXia-Agreements">协议仓库</a></td></tr>
+<tr><td nowrap><b>当前发布</b></td><td><a href="yunxia/releases/r1/release.md">r1</a> · <a href="yunxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>固定地址</b></td><td><a href="yunxia/latest/"><code>yunxia/latest/</code></a>（始终指向当前发布）</td></tr>
+</table>
 
 ## 系列
 
-- [夏 Xià](_series/xia/series.md) · 背书型：母品牌：夏 Xià、子品牌：习以成常 DayForge、子品牌：规夏 GuīXià、子品牌：梦夏 MèngXià、子品牌：幕夏 MùXià、子品牌：同夏 TóngXià、子品牌：养夏 YǎngXià、子品牌：印夏 YìnXià、子品牌：允夏 YǔnXià
+<table>
+<tr><td nowrap><b>系列</b></td><td><a href="_series/xia/series.md">夏 Xià</a> · 背书型</td></tr>
+<tr><td nowrap><b>母品牌</b></td><td><a href="#brand-xia">夏 Xià</a></td></tr>
+<tr><td nowrap><b>子品牌</b></td><td><a href="#brand-dayforge">习以成常 DayForge</a>、<a href="#brand-guixia">规夏 GuīXià</a>、<a href="#brand-mengxia">梦夏 MèngXià</a>、<a href="#brand-muxia">幕夏 MùXià</a>、<a href="#brand-tongxia">同夏 TóngXià</a>、<a href="#brand-yangxia">养夏 YǎngXià</a>、<a href="#brand-yinxia">印夏 YìnXià</a>、<a href="#brand-yunxia">允夏 YǔnXià</a></td></tr>
+</table>
 
 ## 标志所用字体
 
