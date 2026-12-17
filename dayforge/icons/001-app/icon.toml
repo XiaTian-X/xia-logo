@@ -6,7 +6,7 @@ created = "2026-12-16"
 uses = ["app", "favicon", "avatar"]
 
 [state]
-release = "r1"
+release = "r2"
 selected = "v001"
 pending = ""
-updated = "2026-12-16"
+updated = "2026-12-17"

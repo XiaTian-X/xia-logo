@@ -40,14 +40,14 @@
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="dayforge/latest/dayforge-card-narrow-dark-latest.svg">
   <source media="(max-width: 640px)" srcset="dayforge/latest/dayforge-card-narrow-latest.svg">
   <source media="(prefers-color-scheme: dark)" srcset="dayforge/latest/dayforge-card-dark-latest.svg">
-  <img src="dayforge/latest/dayforge-card-latest.svg" alt="习以成常 DayForge · 不止为正，习以成常" width="100%">
+  <img src="dayforge/latest/dayforge-card-latest.svg" alt="习以成常 DayForge 宣传图" width="100%">
 </picture>
 
 <table>
-<tr><td colspan="2" align="center"><a href="dayforge/latest/dayforge-primary-latest.svg"><img src="dayforge/latest/dayforge-primary-latest.svg" alt="习以成常 DayForge" height="96"></a><br><sub>主版原件 · 点击打开 SVG</sub></td></tr>
+<tr><td colspan="2" align="center"><a href="dayforge/latest/dayforge-primary-latest.svg"><img src="dayforge/latest/dayforge-primary-latest.svg" alt="习以成常 DayForge" height="96"></a><br><sub>主版原件 · 点击打开 SVG（上方为宣传图，不是标志组合）</sub></td></tr>
 <tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
-<tr><td nowrap><b>标语</b></td><td><b>不止为正，习以成常</b><br>KeepTrue, DayForge<br><sub>Bù zhǐ wéi zhèng, xí yǐ chéng cháng</sub></td></tr>
-<tr><td nowrap><b>发布</b></td><td><a href="dayforge/releases/r1/release.md">r1</a> · <a href="dayforge/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>标语</b></td><td><b>不止为正&nbsp; 习以成常</b><br><sub>Bù zhǐ wéi zhèng&nbsp; xí yǐ chéng cháng</sub><br>KeepTrue&nbsp; DayForge</td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="dayforge/releases/r2/release.md">r2</a> · <a href="dayforge/releases/r2/guide.md">使用指南</a></td></tr>
 <tr><td nowrap><b>取用</b></td><td><a href="dayforge/latest/dayforge-primary-latest.svg">彩色</a> · <a href="dayforge/latest/dayforge-primary-mono-latest.svg">单色</a> · <a href="dayforge/latest/dayforge-primary-reversed-latest.svg">反白</a> · <a href="dayforge/latest/">全部 <code>latest/</code></a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/DayForge">主仓库</a></td></tr>
 <tr><td nowrap><b>应用图标</b></td><td><a href="dayforge/latest/dayforge-icon-001-app-latest.svg"><img src="dayforge/latest/dayforge-icon-001-app-latest.svg" alt="App 图标" height="64"></a><br><a href="dayforge/latest/dayforge-icon-001-app-latest.svg">App 图标</a><br><sub>App 图标、网站图标、社交头像<br>v001 · <a href="dayforge/icons/001-app/icon.md">说明</a></sub></td></tr>

@@ -7,7 +7,7 @@
 | 项目 | 角色 | 母品牌发布 | 名称 | 阶段 | 方向数 | 选定方向 | 选定版本 | 当前发布 | 更新 |
 |---|---|---|---|---|---|---|---|---|---|
 | [xia](xia/brief.md) | 母品牌 | — | 夏 | delivered | 3 | C | C-v009 | r2 | 2026-10-29 |
-| [dayforge](dayforge/brief.md) | 子品牌 | r2 | 习以成常 | releasing | 8 | H | H-v003 | r1 | 2026-12-16 |
+| [dayforge](dayforge/brief.md) | 子品牌 | r2 | 习以成常 | releasing | 8 | H | H-v003 | r2 | 2026-12-17 |
 | [guixia](guixia/brief.md) | 子品牌 | r2 | 规夏 | delivered | 3 | A | A-v003 | r1 | 2026-12-10 |
 | [mengxia](mengxia/brief.md) | 子品牌 | r2 | 梦夏 | delivered | 4 | E | E-v002 | r1 | 2026-10-30 |
 | [muxia](muxia/brief.md) | 子品牌 | r2 | 幕夏 | delivered | 3 | A | A-v010 | r1 | 2026-12-09 |

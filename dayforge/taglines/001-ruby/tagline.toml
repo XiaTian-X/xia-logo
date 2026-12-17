@@ -1,0 +1,11 @@
+# 标语图元数据（唯一事实来源），由 ./logo tagline 命令维护，请勿手改
+[tagline]
+name = "ruby"
+title = "ruby"
+created = "2026-12-17"
+
+[state]
+release = "r2"
+selected = "v001"
+pending = ""
+updated = "2026-12-17"

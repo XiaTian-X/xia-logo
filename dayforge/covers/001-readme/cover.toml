@@ -1,0 +1,14 @@
+# 封面元数据（唯一事实来源），由 ./logo cover 命令维护，请勿手改
+[cover]
+name = "readme"
+title = "首页展示卡"
+created = "2026-12-17"
+release = "r2"
+platforms = ["readme", "readme-narrow"]
+
+[state]
+status = "live"
+live_on = ["readme", "readme-narrow"]
+live_since = "2026-12-17"
+updated = "2026-12-17"
+readme = "decisions/010-readme-cover-hero.md"
