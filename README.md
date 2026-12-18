@@ -75,7 +75,7 @@
 
 <a href="guixia/latest/guixia-primary-latest.svg"><img src="guixia/latest/guixia-primary-latest.svg" alt="规夏 GuīXià" height="200"></a>
 
-<a href="guixia/latest/guixia-tagline-latest.svg"><img src="guixia/latest/guixia-tagline-latest.svg" alt="立规据实  传技得法" height="48"></a>
+<a href="guixia/latest/guixia-tagline-latest.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="guixia/latest/guixia-tagline-reversed-latest.svg"><img src="guixia/latest/guixia-tagline-latest.svg" alt="立规据实  传技得法" height="48"></picture></a>
 
 <table>
 <tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
@@ -97,7 +97,7 @@
 
 <a href="mengxia/latest/mengxia-primary-latest.svg"><img src="mengxia/latest/mengxia-primary-latest.svg" alt="梦夏 MèngXià" height="200"></a>
 
-<a href="mengxia/latest/mengxia-tagline-latest.svg"><img src="mengxia/latest/mengxia-tagline-latest.svg" alt="织梦千丝  绘境万象" height="48"></a>
+<a href="mengxia/latest/mengxia-tagline-latest.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="mengxia/latest/mengxia-tagline-reversed-latest.svg"><img src="mengxia/latest/mengxia-tagline-latest.svg" alt="织梦千丝  绘境万象" height="48"></picture></a>
 
 <table>
 <tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
@@ -119,7 +119,7 @@
 
 <a href="muxia/latest/muxia-primary-latest.svg"><img src="muxia/latest/muxia-primary-latest.svg" alt="幕夏 MùXià" height="200"></a>
 
-<a href="muxia/latest/muxia-tagline-latest.svg"><img src="muxia/latest/muxia-tagline-latest.svg" alt="序幕轻启  好戏登场" height="48"></a>
+<a href="muxia/latest/muxia-tagline-latest.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="muxia/latest/muxia-tagline-reversed-latest.svg"><img src="muxia/latest/muxia-tagline-latest.svg" alt="序幕轻启  好戏登场" height="48"></picture></a>
 
 <table>
 <tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
@@ -141,7 +141,7 @@
 
 <a href="tongxia/latest/tongxia-primary-latest.svg"><img src="tongxia/latest/tongxia-primary-latest.svg" alt="同夏 TóngXià" height="200"></a>
 
-<a href="tongxia/latest/tongxia-tagline-latest.svg"><img src="tongxia/latest/tongxia-tagline-latest.svg" alt="协同接力  保驾护航" height="48"></a>
+<a href="tongxia/latest/tongxia-tagline-latest.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="tongxia/latest/tongxia-tagline-reversed-latest.svg"><img src="tongxia/latest/tongxia-tagline-latest.svg" alt="协同接力  保驾护航" height="48"></picture></a>
 
 <table>
 <tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
@@ -163,7 +163,7 @@
 
 <a href="yangxia/latest/yangxia-primary-latest.svg"><img src="yangxia/latest/yangxia-primary-latest.svg" alt="养夏 YǎngXià" height="200"></a>
 
-<a href="yangxia/latest/yangxia-tagline-latest.svg"><img src="yangxia/latest/yangxia-tagline-latest.svg" alt="涵养身心  步履轻扬" height="48"></a>
+<a href="yangxia/latest/yangxia-tagline-latest.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="yangxia/latest/yangxia-tagline-reversed-latest.svg"><img src="yangxia/latest/yangxia-tagline-latest.svg" alt="涵养身心  步履轻扬" height="48"></picture></a>
 
 <table>
 <tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
@@ -186,7 +186,7 @@
 
 <a href="yinxia/latest/yinxia-primary-latest.svg"><img src="yinxia/latest/yinxia-primary-latest.svg" alt="印夏 YìnXià" height="200"></a>
 
-<a href="yinxia/latest/yinxia-tagline-latest.svg"><img src="yinxia/latest/yinxia-tagline-latest.svg" alt="刻印方寸  独具锋芒" height="48"></a>
+<a href="yinxia/latest/yinxia-tagline-latest.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="yinxia/latest/yinxia-tagline-reversed-latest.svg"><img src="yinxia/latest/yinxia-tagline-latest.svg" alt="刻印方寸  独具锋芒" height="48"></picture></a>
 
 <table>
 <tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
@@ -208,7 +208,7 @@
 
 <a href="yunxia/latest/yunxia-primary-latest.svg"><img src="yunxia/latest/yunxia-primary-latest.svg" alt="允夏 YǔnXià" height="200"></a>
 
-<a href="yunxia/latest/yunxia-tagline-latest.svg"><img src="yunxia/latest/yunxia-tagline-latest.svg" alt="所允成文  依约循章" height="48"></a>
+<a href="yunxia/latest/yunxia-tagline-latest.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="yunxia/latest/yunxia-tagline-reversed-latest.svg"><img src="yunxia/latest/yunxia-tagline-latest.svg" alt="所允成文  依约循章" height="48"></picture></a>
 
 <table>
 <tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
