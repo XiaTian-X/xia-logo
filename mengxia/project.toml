@@ -6,11 +6,11 @@ client = "Myself"
 created = "2026-10-30"
 
 [state]
-stage = "delivered"
+stage = "releasing"
 selected_direction = "E"
 selected_version = "E-v002"
-current_release = "r1"
-updated = "2026-10-30"
+current_release = "r2"
+updated = "2026-12-18"
 
 # 色板与配色模式继承自母品牌 xia（r2），按系列规则维护
 [palette]

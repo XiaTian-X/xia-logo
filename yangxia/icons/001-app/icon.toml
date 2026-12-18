@@ -6,7 +6,7 @@ created = "2026-12-09"
 uses = ["app"]
 
 [state]
-release = "r1"
+release = "r2"
 selected = "v009"
 pending = ""
-updated = "2026-12-09"
+updated = "2026-12-18"

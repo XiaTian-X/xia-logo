@@ -75,9 +75,12 @@
 
 <a href="guixia/latest/guixia-primary-latest.svg"><img src="guixia/latest/guixia-primary-latest.svg" alt="规夏 GuīXià" height="200"></a>
 
+<a href="guixia/latest/guixia-tagline-latest.svg"><img src="guixia/latest/guixia-tagline-latest.svg" alt="立规据实  传技得法" height="48"></a>
+
 <table>
 <tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
-<tr><td nowrap><b>发布</b></td><td><a href="guixia/releases/r1/release.md">r1</a> · <a href="guixia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>标语</b></td><td><b>立规据实&nbsp; 传技得法</b><br><sub>Lì guī jù shí&nbsp; chuán jì dé fǎ</sub></td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="guixia/releases/r2/release.md">r2</a> · <a href="guixia/releases/r2/guide.md">使用指南</a></td></tr>
 <tr><td nowrap><b>取用</b></td><td><a href="guixia/latest/guixia-primary-latest.svg">彩色</a> · <a href="guixia/latest/guixia-primary-mono-latest.svg">单色</a> · <a href="guixia/latest/guixia-primary-reversed-latest.svg">反白</a> · <a href="guixia/latest/">全部 <code>latest/</code></a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/GuiXia">主仓库</a></td></tr>
 </table>
@@ -94,9 +97,12 @@
 
 <a href="mengxia/latest/mengxia-primary-latest.svg"><img src="mengxia/latest/mengxia-primary-latest.svg" alt="梦夏 MèngXià" height="200"></a>
 
+<a href="mengxia/latest/mengxia-tagline-latest.svg"><img src="mengxia/latest/mengxia-tagline-latest.svg" alt="织梦千丝  绘境万象" height="48"></a>
+
 <table>
 <tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
-<tr><td nowrap><b>发布</b></td><td><a href="mengxia/releases/r1/release.md">r1</a> · <a href="mengxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>标语</b></td><td><b>织梦千丝&nbsp; 绘境万象</b><br><sub>Zhī mèng qiān sī&nbsp; huì jìng wàn xiàng</sub></td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="mengxia/releases/r2/release.md">r2</a> · <a href="mengxia/releases/r2/guide.md">使用指南</a></td></tr>
 <tr><td nowrap><b>取用</b></td><td><a href="mengxia/latest/mengxia-primary-latest.svg">彩色</a> · <a href="mengxia/latest/mengxia-primary-mono-latest.svg">单色</a> · <a href="mengxia/latest/mengxia-primary-reversed-latest.svg">反白</a> · <a href="mengxia/latest/">全部 <code>latest/</code></a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/MengXia">主仓库</a></td></tr>
 </table>
@@ -113,9 +119,12 @@
 
 <a href="muxia/latest/muxia-primary-latest.svg"><img src="muxia/latest/muxia-primary-latest.svg" alt="幕夏 MùXià" height="200"></a>
 
+<a href="muxia/latest/muxia-tagline-latest.svg"><img src="muxia/latest/muxia-tagline-latest.svg" alt="序幕轻启  好戏登场" height="48"></a>
+
 <table>
 <tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
-<tr><td nowrap><b>发布</b></td><td><a href="muxia/releases/r1/release.md">r1</a> · <a href="muxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>标语</b></td><td><b>序幕轻启&nbsp; 好戏登场</b><br><sub>Xù mù qīng qǐ&nbsp; hǎo xì dēng chǎng</sub></td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="muxia/releases/r2/release.md">r2</a> · <a href="muxia/releases/r2/guide.md">使用指南</a></td></tr>
 <tr><td nowrap><b>取用</b></td><td><a href="muxia/latest/muxia-primary-latest.svg">彩色</a> · <a href="muxia/latest/muxia-primary-mono-latest.svg">单色</a> · <a href="muxia/latest/muxia-primary-reversed-latest.svg">反白</a> · <a href="muxia/latest/">全部 <code>latest/</code></a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/MuXia">主仓库</a></td></tr>
 </table>
@@ -132,9 +141,12 @@
 
 <a href="tongxia/latest/tongxia-primary-latest.svg"><img src="tongxia/latest/tongxia-primary-latest.svg" alt="同夏 TóngXià" height="200"></a>
 
+<a href="tongxia/latest/tongxia-tagline-latest.svg"><img src="tongxia/latest/tongxia-tagline-latest.svg" alt="协同接力  保驾护航" height="48"></a>
+
 <table>
 <tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
-<tr><td nowrap><b>发布</b></td><td><a href="tongxia/releases/r1/release.md">r1</a> · <a href="tongxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>标语</b></td><td><b>协同接力&nbsp; 保驾护航</b><br><sub>Xié tóng jiē lì&nbsp; bǎo jià hù háng</sub></td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="tongxia/releases/r2/release.md">r2</a> · <a href="tongxia/releases/r2/guide.md">使用指南</a></td></tr>
 <tr><td nowrap><b>取用</b></td><td><a href="tongxia/latest/tongxia-primary-latest.svg">彩色</a> · <a href="tongxia/latest/tongxia-primary-mono-latest.svg">单色</a> · <a href="tongxia/latest/tongxia-primary-reversed-latest.svg">反白</a> · <a href="tongxia/latest/">全部 <code>latest/</code></a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/TongXia">主仓库</a></td></tr>
 </table>
@@ -151,9 +163,12 @@
 
 <a href="yangxia/latest/yangxia-primary-latest.svg"><img src="yangxia/latest/yangxia-primary-latest.svg" alt="养夏 YǎngXià" height="200"></a>
 
+<a href="yangxia/latest/yangxia-tagline-latest.svg"><img src="yangxia/latest/yangxia-tagline-latest.svg" alt="涵养身心  步履轻扬" height="48"></a>
+
 <table>
 <tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
-<tr><td nowrap><b>发布</b></td><td><a href="yangxia/releases/r1/release.md">r1</a> · <a href="yangxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>标语</b></td><td><b>涵养身心&nbsp; 步履轻扬</b><br><sub>Hán yǎng shēn xīn&nbsp; bù lǚ qīng yáng</sub></td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="yangxia/releases/r2/release.md">r2</a> · <a href="yangxia/releases/r2/guide.md">使用指南</a></td></tr>
 <tr><td nowrap><b>取用</b></td><td><a href="yangxia/latest/yangxia-primary-latest.svg">彩色</a> · <a href="yangxia/latest/yangxia-primary-mono-latest.svg">单色</a> · <a href="yangxia/latest/yangxia-primary-reversed-latest.svg">反白</a> · <a href="yangxia/latest/">全部 <code>latest/</code></a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/YangXia">主仓库</a></td></tr>
 <tr><td nowrap><b>应用图标</b></td><td><a href="yangxia/latest/yangxia-icon-001-app-latest.svg"><img src="yangxia/latest/yangxia-icon-001-app-latest.svg" alt="App 图标" height="64"></a><br><a href="yangxia/latest/yangxia-icon-001-app-latest.svg">App 图标</a><br><sub>v009 · <a href="yangxia/icons/001-app/icon.md">说明</a></sub></td></tr>
@@ -171,9 +186,12 @@
 
 <a href="yinxia/latest/yinxia-primary-latest.svg"><img src="yinxia/latest/yinxia-primary-latest.svg" alt="印夏 YìnXià" height="200"></a>
 
+<a href="yinxia/latest/yinxia-tagline-latest.svg"><img src="yinxia/latest/yinxia-tagline-latest.svg" alt="刻印方寸  独具锋芒" height="48"></a>
+
 <table>
 <tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
-<tr><td nowrap><b>发布</b></td><td><a href="yinxia/releases/r1/release.md">r1</a> · <a href="yinxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>标语</b></td><td><b>刻印方寸&nbsp; 独具锋芒</b><br><sub>Kè yìn fāng cùn&nbsp; dú jù fēng máng</sub></td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="yinxia/releases/r2/release.md">r2</a> · <a href="yinxia/releases/r2/guide.md">使用指南</a></td></tr>
 <tr><td nowrap><b>取用</b></td><td><a href="yinxia/latest/yinxia-primary-latest.svg">彩色</a> · <a href="yinxia/latest/yinxia-primary-mono-latest.svg">单色</a> · <a href="yinxia/latest/yinxia-primary-reversed-latest.svg">反白</a> · <a href="yinxia/latest/">全部 <code>latest/</code></a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/YinXia">主仓库</a></td></tr>
 </table>
@@ -190,9 +208,12 @@
 
 <a href="yunxia/latest/yunxia-primary-latest.svg"><img src="yunxia/latest/yunxia-primary-latest.svg" alt="允夏 YǔnXià" height="200"></a>
 
+<a href="yunxia/latest/yunxia-tagline-latest.svg"><img src="yunxia/latest/yunxia-tagline-latest.svg" alt="所允成文  依约循章" height="48"></a>
+
 <table>
 <tr><td nowrap><b>品牌</b></td><td>子品牌 · <a href="_series/xia/series.md">夏 Xià</a> 系列（背书型）</td></tr>
-<tr><td nowrap><b>发布</b></td><td><a href="yunxia/releases/r1/release.md">r1</a> · <a href="yunxia/releases/r1/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>标语</b></td><td><b>所允成文&nbsp; 依约循章</b><br><sub>Suǒ yǔn chéng wén&nbsp; yī yuē xún zhāng</sub></td></tr>
+<tr><td nowrap><b>发布</b></td><td><a href="yunxia/releases/r2/release.md">r2</a> · <a href="yunxia/releases/r2/guide.md">使用指南</a></td></tr>
 <tr><td nowrap><b>取用</b></td><td><a href="yunxia/latest/yunxia-primary-latest.svg">彩色</a> · <a href="yunxia/latest/yunxia-primary-mono-latest.svg">单色</a> · <a href="yunxia/latest/yunxia-primary-reversed-latest.svg">反白</a> · <a href="yunxia/latest/">全部 <code>latest/</code></a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/YunXia">主仓库</a> · <a href="https://github.com/XiaTian-X/YunXia-Agreements">协议仓库</a></td></tr>
 </table>
