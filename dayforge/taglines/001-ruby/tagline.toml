@@ -5,7 +5,7 @@ title = "ruby"
 created = "2026-12-17"
 
 [state]
-release = "r2"
-selected = "v001"
+release = "r3"
+selected = "v002"
 pending = ""
-updated = "2026-12-17"
+updated = "2026-12-18"

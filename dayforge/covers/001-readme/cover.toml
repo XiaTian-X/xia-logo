@@ -3,12 +3,12 @@
 name = "readme"
 title = "首页展示卡"
 created = "2026-12-17"
-release = "r2"
+release = "r3"
 platforms = ["readme", "readme-narrow"]
 
 [state]
 status = "live"
 live_on = ["readme", "readme-narrow"]
 live_since = "2026-12-17"
-updated = "2026-12-17"
+updated = "2026-12-18"
 readme = "decisions/010-readme-cover-hero.md"
