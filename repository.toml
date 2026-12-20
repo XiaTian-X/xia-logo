@@ -3,6 +3,7 @@ kind = "workspace"
 
 # 设计仓库首页 README.md 的文字（./logo index 生成 README，其余内容来自项目记录）
 [readme]
+navigation = "text"
 title = "夏 Xià · Logo 设计仓库"
 description = "夏 Xià 系列品牌的 Logo 设计、版本与发布记录，由 [印夏 YìnXià](https://github.com/XiaTian-X/YinXia) 管理。"
 notice = """

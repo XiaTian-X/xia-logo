@@ -7,9 +7,9 @@
 ## 品牌
 
 <table>
-<tr><td align="center" width="33%"><a href="#brand-xia"><img src="xia/latest/xia-primary-latest.svg" alt="夏 Xià" height="56"></a><br><a href="#brand-xia">夏 Xià</a></td><td align="center" width="33%"><a href="#brand-dayforge"><img src="dayforge/latest/dayforge-primary-latest.svg" alt="习以成常 DayForge" height="56"></a><br><a href="#brand-dayforge">习以成常 DayForge</a></td><td align="center" width="33%"><a href="#brand-guixia"><img src="guixia/latest/guixia-primary-latest.svg" alt="规夏 GuīXià" height="56"></a><br><a href="#brand-guixia">规夏 GuīXià</a></td></tr>
-<tr><td align="center" width="33%"><a href="#brand-mengxia"><img src="mengxia/latest/mengxia-primary-latest.svg" alt="梦夏 MèngXià" height="56"></a><br><a href="#brand-mengxia">梦夏 MèngXià</a></td><td align="center" width="33%"><a href="#brand-muxia"><img src="muxia/latest/muxia-primary-latest.svg" alt="幕夏 MùXià" height="56"></a><br><a href="#brand-muxia">幕夏 MùXià</a></td><td align="center" width="33%"><a href="#brand-tongxia"><img src="tongxia/latest/tongxia-primary-latest.svg" alt="同夏 TóngXià" height="56"></a><br><a href="#brand-tongxia">同夏 TóngXià</a></td></tr>
-<tr><td align="center" width="33%"><a href="#brand-yangxia"><img src="yangxia/latest/yangxia-primary-latest.svg" alt="养夏 YǎngXià" height="56"></a><br><a href="#brand-yangxia">养夏 YǎngXià</a></td><td align="center" width="33%"><a href="#brand-yinxia"><img src="yinxia/latest/yinxia-primary-latest.svg" alt="印夏 YìnXià" height="56"></a><br><a href="#brand-yinxia">印夏 YìnXià</a></td><td align="center" width="33%"><a href="#brand-yunxia"><img src="yunxia/latest/yunxia-primary-latest.svg" alt="允夏 YǔnXià" height="56"></a><br><a href="#brand-yunxia">允夏 YǔnXià</a></td></tr>
+<tr><td align="center" width="33%"><a href="#brand-xia">夏 Xià</a></td><td align="center" width="33%"><a href="#brand-dayforge">习以成常 DayForge</a></td><td align="center" width="33%"><a href="#brand-guixia">规夏 GuīXià</a></td></tr>
+<tr><td align="center" width="33%"><a href="#brand-mengxia">梦夏 MèngXià</a></td><td align="center" width="33%"><a href="#brand-muxia">幕夏 MùXià</a></td><td align="center" width="33%"><a href="#brand-tongxia">同夏 TóngXià</a></td></tr>
+<tr><td align="center" width="33%"><a href="#brand-yangxia">养夏 YǎngXià</a></td><td align="center" width="33%"><a href="#brand-yinxia">印夏 YìnXià</a></td><td align="center" width="33%"><a href="#brand-yunxia">允夏 YǔnXià</a></td></tr>
 </table>
 
 <a name="brand-xia"></a>
