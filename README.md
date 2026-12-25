@@ -77,11 +77,15 @@
 
 > 下载的图样只能用于许可范围内的展示，以及获准的头像或项目用途。详见[使用声明](#yinxia-usage-notice)。
 
-<a href="guixia/latest/guixia-primary-latest.svg"><img src="guixia/latest/guixia-primary-latest.svg" alt="规夏 GuīXià" height="200"></a>
-
-<a href="guixia/latest/guixia-tagline-latest.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="guixia/latest/guixia-tagline-reversed-latest.svg"><img src="guixia/latest/guixia-tagline-latest.svg" alt="立规据实  传技得法" height="48"></picture></a>
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="guixia/latest/guixia-card-narrow-dark-latest.svg">
+  <source media="(max-width: 640px)" srcset="guixia/latest/guixia-card-narrow-latest.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="guixia/latest/guixia-card-dark-latest.svg">
+  <img src="guixia/latest/guixia-card-latest.svg" alt="规夏 GuīXià 宣传图" width="100%">
+</picture>
 
 <table>
+<tr><td colspan="2" align="center"><a href="guixia/latest/guixia-primary-latest.svg"><img src="guixia/latest/guixia-primary-latest.svg" alt="规夏 GuīXià" height="124"></a><br><sub>点击图片打开标志原件（SVG）。上方是宣传图，不能当作标志使用。</sub></td></tr>
 <tr><td nowrap><b>品牌关系</b></td><td><a href="_series/xia/series.md">夏 Xià</a> 系列的子品牌</td></tr>
 <tr><td nowrap><b>标语</b></td><td><b>立规据实&nbsp; 传技得法</b><br><sub>lì guī jù shí&nbsp; chuán jì dé fǎ</sub></td></tr>
 <tr><td nowrap><b>副标语</b></td><td>在规矩方圆之间尽展所长<br><sub>zài guī jǔ fāng yuán zhī jiān jìn zhǎn suǒ cháng</sub></td></tr>
@@ -100,11 +104,15 @@
 
 > 下载的图样只能用于许可范围内的展示，以及获准的头像或项目用途。详见[使用声明](#yinxia-usage-notice)。
 
-<a href="mengxia/latest/mengxia-primary-latest.svg"><img src="mengxia/latest/mengxia-primary-latest.svg" alt="梦夏 MèngXià" height="200"></a>
-
-<a href="mengxia/latest/mengxia-tagline-latest.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="mengxia/latest/mengxia-tagline-reversed-latest.svg"><img src="mengxia/latest/mengxia-tagline-latest.svg" alt="织梦千丝  绘境万象" height="48"></picture></a>
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="mengxia/latest/mengxia-card-narrow-dark-latest.svg">
+  <source media="(max-width: 640px)" srcset="mengxia/latest/mengxia-card-narrow-latest.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="mengxia/latest/mengxia-card-dark-latest.svg">
+  <img src="mengxia/latest/mengxia-card-latest.svg" alt="梦夏 MèngXià 宣传图" width="100%">
+</picture>
 
 <table>
+<tr><td colspan="2" align="center"><a href="mengxia/latest/mengxia-primary-latest.svg"><img src="mengxia/latest/mengxia-primary-latest.svg" alt="梦夏 MèngXià" height="132"></a><br><sub>点击图片打开标志原件（SVG）。上方是宣传图，不能当作标志使用。</sub></td></tr>
 <tr><td nowrap><b>品牌关系</b></td><td><a href="_series/xia/series.md">夏 Xià</a> 系列的子品牌</td></tr>
 <tr><td nowrap><b>标语</b></td><td><b>织梦千丝&nbsp; 绘境万象</b><br><sub>zhī mèng qiān sī&nbsp; huì jìng wàn xiàng</sub></td></tr>
 <tr><td nowrap><b>副标语</b></td><td>让梦在光影中醒来<br><sub>ràng mèng zài guāng yǐng zhōng xǐng lái</sub></td></tr>
