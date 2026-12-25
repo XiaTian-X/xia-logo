@@ -14,7 +14,7 @@
 | [mengxia](mengxia/brief.md) | 子品牌 | r4 | 梦夏 | releasing | 4 | E | E-v002 | r3 | 2026-12-18 |
 | [muxia](muxia/brief.md) | 子品牌 | r4 | 幕夏 | releasing | 3 | A | A-v010 | r3 | 2026-12-18 |
 | [tongxia](tongxia/brief.md) | 子品牌 | r4 | 同夏 | releasing | 4 | B | B-v008 | r4 | 2026-12-25 |
-| [yangxia](yangxia/brief.md) | 子品牌 | r4 | 养夏 | releasing | 8 | H | H-v014 | r3 | 2026-12-18 |
+| [yangxia](yangxia/brief.md) | 子品牌 | r4 | 养夏 | releasing | 8 | H | H-v015 | r4 | 2026-12-25 |
 | [yinxia](yinxia/brief.md) | 子品牌 | r4 | 印夏 | releasing | 2 | B | B-v002 | r3 | 2026-12-18 |
 | [yunxia](yunxia/brief.md) | 子品牌 | r4 | 允夏 | releasing | 3 | C | C-v003 | r3 | 2026-12-18 |
 

@@ -175,7 +175,7 @@
 <tr><td nowrap><b>品牌关系</b></td><td><a href="_series/xia/series.md">夏 Xià</a> 系列的子品牌</td></tr>
 <tr><td nowrap><b>标语</b></td><td><b>涵养身心&nbsp; 步履轻扬</b><br><sub>hán yǎng shēn xīn&nbsp; bù lǚ qīng yáng</sub></td></tr>
 <tr><td nowrap><b>副标语</b></td><td>在动静之间找回生命的节奏<br><sub>zài dòng jìng zhī jiān zhǎo huí shēng mìng de jié zòu</sub></td></tr>
-<tr><td nowrap><b>当前发布</b></td><td><a href="yangxia/releases/r3/release.md">r3 发布说明</a> · <a href="yangxia/releases/r3/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>当前发布</b></td><td><a href="yangxia/releases/r4/release.md">r4 发布说明</a> · <a href="yangxia/releases/r4/guide.md">使用指南</a></td></tr>
 <tr><td nowrap><b>查看文件</b></td><td><a href="yangxia/latest/yangxia-primary-latest.svg">彩色</a> · <a href="yangxia/latest/yangxia-primary-mono-latest.svg">单色</a> · <a href="yangxia/latest/yangxia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="yangxia/latest/">全部文件（<code>latest/</code>）</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/YangXia">项目主仓库</a></td></tr>
 <tr><td nowrap><b>应用图标</b></td><td><a href="yangxia/latest/yangxia-icon-001-app-latest.svg"><img src="yangxia/latest/yangxia-icon-001-app-latest.svg" alt="App 图标" height="64"></a><br><a href="yangxia/latest/yangxia-icon-001-app-latest.svg">App 图标</a><br><sub>v009 · <a href="yangxia/icons/001-app/icon.md">说明</a></sub></td></tr>

@@ -8,9 +8,9 @@ created = "2026-11-08"
 [state]
 stage = "releasing"
 selected_direction = "H"
-selected_version = "H-v014"
-current_release = "r3"
-updated = "2026-12-18"
+selected_version = "H-v015"
+current_release = "r4"
+updated = "2026-12-25"
 
 # 色板与配色模式继承自母品牌 xia（r2），按系列规则维护
 [palette]
