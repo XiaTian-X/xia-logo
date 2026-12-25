@@ -32,7 +32,7 @@
 <tr><td nowrap><b>标语</b></td><td><b>源于一夏&nbsp; 众创未来</b><br><sub>yuán yú yī Xià&nbsp; zhòng chuàng wèi lái</sub></td></tr>
 <tr><td nowrap><b>副标语</b></td><td>在求索中凝聚不熄的薪火<br><sub>zài qiú suǒ zhōng níng jù bù xī de xīn huǒ</sub></td></tr>
 <tr><td nowrap><b>当前发布</b></td><td><a href="xia/releases/r4/release.md">r4 发布说明</a> · <a href="xia/releases/r4/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>查看文件</b></td><td><a href="xia/latest/xia-primary-latest.svg">彩色</a> · <a href="xia/latest/xia-primary-mono-latest.svg">单色</a> · <a href="xia/latest/xia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="xia/latest/">查看当前文件（<code>latest/</code>）</a></td></tr>
+<tr><td nowrap><b>查看文件</b></td><td><a href="xia/latest/xia-primary-latest.svg">彩色</a> · <a href="xia/latest/xia-primary-mono-latest.svg">单色</a> · <a href="xia/latest/xia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="xia/latest/">全部文件（<code>latest/</code>）</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X">GitHub 个人主页</a></td></tr>
 <tr><td nowrap><b>应用图标</b></td><td><a href="xia/latest/xia-icon-001-avatar-latest.svg"><img src="xia/latest/xia-icon-001-avatar-latest.svg" alt="头像" height="64"></a><br><a href="xia/latest/xia-icon-001-avatar-latest.svg">头像</a><br><sub>社交头像<br>v001 · <a href="xia/icons/001-avatar/icon.md">说明</a></sub></td></tr>
 </table>
@@ -58,7 +58,7 @@
 <tr><td nowrap><b>标语</b></td><td><b>不止为正&nbsp; 习以成常</b><br><sub>bù zhǐ wéi zhèng&nbsp; xí yǐ chéng cháng</sub><br>KeepTrue&nbsp; DayForge</td></tr>
 <tr><td nowrap><b>副标语</b></td><td>以四季践行筑就长青的底色<br><sub>yǐ sì jì jiàn xíng zhù jiù cháng qīng de dǐ sè</sub></td></tr>
 <tr><td nowrap><b>当前发布</b></td><td><a href="dayforge/releases/r3/release.md">r3 发布说明</a> · <a href="dayforge/releases/r3/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>查看文件</b></td><td><a href="dayforge/latest/dayforge-primary-latest.svg">彩色</a> · <a href="dayforge/latest/dayforge-primary-mono-latest.svg">单色</a> · <a href="dayforge/latest/dayforge-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="dayforge/latest/">查看当前文件（<code>latest/</code>）</a></td></tr>
+<tr><td nowrap><b>查看文件</b></td><td><a href="dayforge/latest/dayforge-primary-latest.svg">彩色</a> · <a href="dayforge/latest/dayforge-primary-mono-latest.svg">单色</a> · <a href="dayforge/latest/dayforge-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="dayforge/latest/">全部文件（<code>latest/</code>）</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/DayForge">项目主仓库</a></td></tr>
 <tr><td nowrap><b>应用图标</b></td><td><a href="dayforge/latest/dayforge-icon-001-app-latest.svg"><img src="dayforge/latest/dayforge-icon-001-app-latest.svg" alt="App 图标" height="64"></a><br><a href="dayforge/latest/dayforge-icon-001-app-latest.svg">App 图标</a><br><sub>App 图标、网站图标、社交头像<br>v001 · <a href="dayforge/icons/001-app/icon.md">说明</a></sub></td></tr>
 <tr><td nowrap rowspan="2"><b>动态标志</b></td><td><a href="dayforge/latest/dayforge-motion-001-zheng-latest.svg"><img src="dayforge/latest/dayforge-motion-001-zheng-latest.svg" alt="不止为正（正字）" height="64"></a><br><a href="dayforge/latest/dayforge-motion-001-zheng-latest.svg">不止为正（正字）</a><br><sub>v001 · <a href="dayforge/motions/001-zheng/motion.md">说明</a></sub></td></tr>
@@ -83,8 +83,8 @@
 <tr><td nowrap><b>品牌关系</b></td><td><a href="_series/xia/series.md">夏 Xià</a> 系列的子品牌</td></tr>
 <tr><td nowrap><b>标语</b></td><td><b>立规据实&nbsp; 传技得法</b><br><sub>lì guī jù shí&nbsp; chuán jì dé fǎ</sub></td></tr>
 <tr><td nowrap><b>副标语</b></td><td>在规矩方圆之间尽展所长<br><sub>zài guī jǔ fāng yuán zhī jiān jìn zhǎn suǒ cháng</sub></td></tr>
-<tr><td nowrap><b>当前发布</b></td><td><a href="guixia/releases/r3/release.md">r3 发布说明</a> · <a href="guixia/releases/r3/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>查看文件</b></td><td><a href="guixia/latest/guixia-primary-latest.svg">彩色</a> · <a href="guixia/latest/guixia-primary-mono-latest.svg">单色</a> · <a href="guixia/latest/guixia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="guixia/latest/">查看当前文件（<code>latest/</code>）</a></td></tr>
+<tr><td nowrap><b>当前发布</b></td><td><a href="guixia/releases/r4/release.md">r4 发布说明</a> · <a href="guixia/releases/r4/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>查看文件</b></td><td><a href="guixia/latest/guixia-primary-latest.svg">彩色</a> · <a href="guixia/latest/guixia-primary-mono-latest.svg">单色</a> · <a href="guixia/latest/guixia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="guixia/latest/">全部文件（<code>latest/</code>）</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/GuiXia">项目主仓库</a></td></tr>
 </table>
 
@@ -107,7 +107,7 @@
 <tr><td nowrap><b>标语</b></td><td><b>织梦千丝&nbsp; 绘境万象</b><br><sub>zhī mèng qiān sī&nbsp; huì jìng wàn xiàng</sub></td></tr>
 <tr><td nowrap><b>副标语</b></td><td>让梦在光影中醒来<br><sub>ràng mèng zài guāng yǐng zhōng xǐng lái</sub></td></tr>
 <tr><td nowrap><b>当前发布</b></td><td><a href="mengxia/releases/r3/release.md">r3 发布说明</a> · <a href="mengxia/releases/r3/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>查看文件</b></td><td><a href="mengxia/latest/mengxia-primary-latest.svg">彩色</a> · <a href="mengxia/latest/mengxia-primary-mono-latest.svg">单色</a> · <a href="mengxia/latest/mengxia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="mengxia/latest/">查看当前文件（<code>latest/</code>）</a></td></tr>
+<tr><td nowrap><b>查看文件</b></td><td><a href="mengxia/latest/mengxia-primary-latest.svg">彩色</a> · <a href="mengxia/latest/mengxia-primary-mono-latest.svg">单色</a> · <a href="mengxia/latest/mengxia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="mengxia/latest/">全部文件（<code>latest/</code>）</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/MengXia">项目主仓库</a></td></tr>
 </table>
 
@@ -130,7 +130,7 @@
 <tr><td nowrap><b>标语</b></td><td><b>序幕轻启&nbsp; 好戏登场</b><br><sub>xù mù qīng qǐ&nbsp; hǎo xì dēng chǎng</sub></td></tr>
 <tr><td nowrap><b>副标语</b></td><td>凭刹那灵光演绎鲜活故事<br><sub>píng chà nà líng guāng yǎn yì xiān huó gù shi</sub></td></tr>
 <tr><td nowrap><b>当前发布</b></td><td><a href="muxia/releases/r3/release.md">r3 发布说明</a> · <a href="muxia/releases/r3/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>查看文件</b></td><td><a href="muxia/latest/muxia-primary-latest.svg">彩色</a> · <a href="muxia/latest/muxia-primary-mono-latest.svg">单色</a> · <a href="muxia/latest/muxia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="muxia/latest/">查看当前文件（<code>latest/</code>）</a></td></tr>
+<tr><td nowrap><b>查看文件</b></td><td><a href="muxia/latest/muxia-primary-latest.svg">彩色</a> · <a href="muxia/latest/muxia-primary-mono-latest.svg">单色</a> · <a href="muxia/latest/muxia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="muxia/latest/">全部文件（<code>latest/</code>）</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/MuXia">项目主仓库</a></td></tr>
 </table>
 
@@ -152,8 +152,8 @@
 <tr><td nowrap><b>品牌关系</b></td><td><a href="_series/xia/series.md">夏 Xià</a> 系列的子品牌</td></tr>
 <tr><td nowrap><b>标语</b></td><td><b>协同接力&nbsp; 保驾护航</b><br><sub>xié tóng jiē lì&nbsp; bǎo jià hù háng</sub></td></tr>
 <tr><td nowrap><b>副标语</b></td><td>我们一起可以做得更好<br><sub>wǒ men yī qǐ kě yǐ zuò de gèng hǎo</sub></td></tr>
-<tr><td nowrap><b>当前发布</b></td><td><a href="tongxia/releases/r3/release.md">r3 发布说明</a> · <a href="tongxia/releases/r3/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>查看文件</b></td><td><a href="tongxia/latest/tongxia-primary-latest.svg">彩色</a> · <a href="tongxia/latest/tongxia-primary-mono-latest.svg">单色</a> · <a href="tongxia/latest/tongxia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="tongxia/latest/">查看当前文件（<code>latest/</code>）</a></td></tr>
+<tr><td nowrap><b>当前发布</b></td><td><a href="tongxia/releases/r4/release.md">r4 发布说明</a> · <a href="tongxia/releases/r4/guide.md">使用指南</a></td></tr>
+<tr><td nowrap><b>查看文件</b></td><td><a href="tongxia/latest/tongxia-primary-latest.svg">彩色</a> · <a href="tongxia/latest/tongxia-primary-mono-latest.svg">单色</a> · <a href="tongxia/latest/tongxia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="tongxia/latest/">全部文件（<code>latest/</code>）</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/TongXia">项目主仓库</a></td></tr>
 </table>
 
@@ -176,7 +176,7 @@
 <tr><td nowrap><b>标语</b></td><td><b>涵养身心&nbsp; 步履轻扬</b><br><sub>hán yǎng shēn xīn&nbsp; bù lǚ qīng yáng</sub></td></tr>
 <tr><td nowrap><b>副标语</b></td><td>在动静之间找回生命的节奏<br><sub>zài dòng jìng zhī jiān zhǎo huí shēng mìng de jié zòu</sub></td></tr>
 <tr><td nowrap><b>当前发布</b></td><td><a href="yangxia/releases/r3/release.md">r3 发布说明</a> · <a href="yangxia/releases/r3/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>查看文件</b></td><td><a href="yangxia/latest/yangxia-primary-latest.svg">彩色</a> · <a href="yangxia/latest/yangxia-primary-mono-latest.svg">单色</a> · <a href="yangxia/latest/yangxia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="yangxia/latest/">查看当前文件（<code>latest/</code>）</a></td></tr>
+<tr><td nowrap><b>查看文件</b></td><td><a href="yangxia/latest/yangxia-primary-latest.svg">彩色</a> · <a href="yangxia/latest/yangxia-primary-mono-latest.svg">单色</a> · <a href="yangxia/latest/yangxia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="yangxia/latest/">全部文件（<code>latest/</code>）</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/YangXia">项目主仓库</a></td></tr>
 <tr><td nowrap><b>应用图标</b></td><td><a href="yangxia/latest/yangxia-icon-001-app-latest.svg"><img src="yangxia/latest/yangxia-icon-001-app-latest.svg" alt="App 图标" height="64"></a><br><a href="yangxia/latest/yangxia-icon-001-app-latest.svg">App 图标</a><br><sub>v009 · <a href="yangxia/icons/001-app/icon.md">说明</a></sub></td></tr>
 </table>
@@ -200,7 +200,7 @@
 <tr><td nowrap><b>标语</b></td><td><b>刻印方寸&nbsp; 独具锋芒</b><br><sub>kè yìn fāng cùn&nbsp; dú jù fēng máng</sub></td></tr>
 <tr><td nowrap><b>副标语</b></td><td>从第一笔到每一次亮相<br><sub>cóng dì yī bǐ dào měi yī cì liàng xiàng</sub></td></tr>
 <tr><td nowrap><b>当前发布</b></td><td><a href="yinxia/releases/r3/release.md">r3 发布说明</a> · <a href="yinxia/releases/r3/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>查看文件</b></td><td><a href="yinxia/latest/yinxia-primary-latest.svg">彩色</a> · <a href="yinxia/latest/yinxia-primary-mono-latest.svg">单色</a> · <a href="yinxia/latest/yinxia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="yinxia/latest/">查看当前文件（<code>latest/</code>）</a></td></tr>
+<tr><td nowrap><b>查看文件</b></td><td><a href="yinxia/latest/yinxia-primary-latest.svg">彩色</a> · <a href="yinxia/latest/yinxia-primary-mono-latest.svg">单色</a> · <a href="yinxia/latest/yinxia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="yinxia/latest/">全部文件（<code>latest/</code>）</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/YinXia">项目主仓库</a></td></tr>
 </table>
 
@@ -223,7 +223,7 @@
 <tr><td nowrap><b>标语</b></td><td><b>所允成文&nbsp; 依约循章</b><br><sub>suǒ yǔn chéng wén&nbsp; yī yuē xún zhāng</sub></td></tr>
 <tr><td nowrap><b>副标语</b></td><td>在允诺之中守护创造的自由<br><sub>zài yǔn nuò zhī zhōng shǒu hù chuàng zào de zì yóu</sub></td></tr>
 <tr><td nowrap><b>当前发布</b></td><td><a href="yunxia/releases/r3/release.md">r3 发布说明</a> · <a href="yunxia/releases/r3/guide.md">使用指南</a></td></tr>
-<tr><td nowrap><b>查看文件</b></td><td><a href="yunxia/latest/yunxia-primary-latest.svg">彩色</a> · <a href="yunxia/latest/yunxia-primary-mono-latest.svg">单色</a> · <a href="yunxia/latest/yunxia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="yunxia/latest/">查看当前文件（<code>latest/</code>）</a></td></tr>
+<tr><td nowrap><b>查看文件</b></td><td><a href="yunxia/latest/yunxia-primary-latest.svg">彩色</a> · <a href="yunxia/latest/yunxia-primary-mono-latest.svg">单色</a> · <a href="yunxia/latest/yunxia-primary-reversed-latest.svg">反白（深色底上用浅色图形）</a> · <a href="yunxia/latest/">全部文件（<code>latest/</code>）</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/YunXia">项目主仓库</a> · <a href="https://github.com/XiaTian-X/YunXia-Agreements">协议仓库</a></td></tr>
 </table>
 
