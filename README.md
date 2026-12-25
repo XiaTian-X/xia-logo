@@ -131,11 +131,15 @@
 
 > 下载的图样只能用于许可范围内的展示，以及获准的头像或项目用途。详见[使用声明](#yinxia-usage-notice)。
 
-<a href="muxia/latest/muxia-primary-latest.svg"><img src="muxia/latest/muxia-primary-latest.svg" alt="幕夏 MùXià" height="200"></a>
-
-<a href="muxia/latest/muxia-tagline-latest.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="muxia/latest/muxia-tagline-reversed-latest.svg"><img src="muxia/latest/muxia-tagline-latest.svg" alt="序幕轻启  好戏登场" height="48"></picture></a>
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="muxia/latest/muxia-card-narrow-dark-latest.svg">
+  <source media="(max-width: 640px)" srcset="muxia/latest/muxia-card-narrow-latest.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="muxia/latest/muxia-card-dark-latest.svg">
+  <img src="muxia/latest/muxia-card-latest.svg" alt="幕夏 MùXià 宣传图" width="100%">
+</picture>
 
 <table>
+<tr><td colspan="2" align="center"><a href="muxia/latest/muxia-primary-latest.svg"><img src="muxia/latest/muxia-primary-latest.svg" alt="幕夏 MùXià" height="126"></a><br><sub>点击图片打开标志原件（SVG）。上方是宣传图，不能当作标志使用。</sub></td></tr>
 <tr><td nowrap><b>品牌关系</b></td><td><a href="_series/xia/series.md">夏 Xià</a> 系列的子品牌</td></tr>
 <tr><td nowrap><b>标语</b></td><td><b>序幕轻启&nbsp; 好戏登场</b><br><sub>xù mù qīng qǐ&nbsp; hǎo xì dēng chǎng</sub></td></tr>
 <tr><td nowrap><b>副标语</b></td><td>凭刹那灵光演绎鲜活故事<br><sub>píng chà nà líng guāng yǎn yì xiān huó gù shi</sub></td></tr>
@@ -154,11 +158,15 @@
 
 > 下载的图样只能用于许可范围内的展示，以及获准的头像或项目用途。详见[使用声明](#yinxia-usage-notice)。
 
-<a href="tongxia/latest/tongxia-primary-latest.svg"><img src="tongxia/latest/tongxia-primary-latest.svg" alt="同夏 TóngXià" height="200"></a>
-
-<a href="tongxia/latest/tongxia-tagline-latest.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="tongxia/latest/tongxia-tagline-reversed-latest.svg"><img src="tongxia/latest/tongxia-tagline-latest.svg" alt="协同接力  保驾护航" height="48"></picture></a>
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="tongxia/latest/tongxia-card-narrow-dark-latest.svg">
+  <source media="(max-width: 640px)" srcset="tongxia/latest/tongxia-card-narrow-latest.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="tongxia/latest/tongxia-card-dark-latest.svg">
+  <img src="tongxia/latest/tongxia-card-latest.svg" alt="同夏 TóngXià 宣传图" width="100%">
+</picture>
 
 <table>
+<tr><td colspan="2" align="center"><a href="tongxia/latest/tongxia-primary-latest.svg"><img src="tongxia/latest/tongxia-primary-latest.svg" alt="同夏 TóngXià" height="128"></a><br><sub>点击图片打开标志原件（SVG）。上方是宣传图，不能当作标志使用。</sub></td></tr>
 <tr><td nowrap><b>品牌关系</b></td><td><a href="_series/xia/series.md">夏 Xià</a> 系列的子品牌</td></tr>
 <tr><td nowrap><b>标语</b></td><td><b>协同接力&nbsp; 保驾护航</b><br><sub>xié tóng jiē lì&nbsp; bǎo jià hù háng</sub></td></tr>
 <tr><td nowrap><b>副标语</b></td><td>我们一起可以做得更好<br><sub>wǒ men yī qǐ kě yǐ zuò de gèng hǎo</sub></td></tr>
@@ -177,11 +185,15 @@
 
 > 下载的图样只能用于许可范围内的展示，以及获准的头像或项目用途。详见[使用声明](#yinxia-usage-notice)。
 
-<a href="yangxia/latest/yangxia-primary-latest.svg"><img src="yangxia/latest/yangxia-primary-latest.svg" alt="养夏 YǎngXià" height="200"></a>
-
-<a href="yangxia/latest/yangxia-tagline-latest.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="yangxia/latest/yangxia-tagline-reversed-latest.svg"><img src="yangxia/latest/yangxia-tagline-latest.svg" alt="涵养身心  步履轻扬" height="48"></picture></a>
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="yangxia/latest/yangxia-card-narrow-dark-latest.svg">
+  <source media="(max-width: 640px)" srcset="yangxia/latest/yangxia-card-narrow-latest.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="yangxia/latest/yangxia-card-dark-latest.svg">
+  <img src="yangxia/latest/yangxia-card-latest.svg" alt="养夏 YǎngXià 宣传图" width="100%">
+</picture>
 
 <table>
+<tr><td colspan="2" align="center"><a href="yangxia/latest/yangxia-primary-latest.svg"><img src="yangxia/latest/yangxia-primary-latest.svg" alt="养夏 YǎngXià" height="131"></a><br><sub>点击图片打开标志原件（SVG）。上方是宣传图，不能当作标志使用。</sub></td></tr>
 <tr><td nowrap><b>品牌关系</b></td><td><a href="_series/xia/series.md">夏 Xià</a> 系列的子品牌</td></tr>
 <tr><td nowrap><b>标语</b></td><td><b>涵养身心&nbsp; 步履轻扬</b><br><sub>hán yǎng shēn xīn&nbsp; bù lǚ qīng yáng</sub></td></tr>
 <tr><td nowrap><b>副标语</b></td><td>在动静之间找回生命的节奏<br><sub>zài dòng jìng zhī jiān zhǎo huí shēng mìng de jié zòu</sub></td></tr>
@@ -201,11 +213,15 @@
 
 > 下载的图样只能用于许可范围内的展示，以及获准的头像或项目用途。详见[使用声明](#yinxia-usage-notice)。
 
-<a href="yinxia/latest/yinxia-primary-latest.svg"><img src="yinxia/latest/yinxia-primary-latest.svg" alt="印夏 YìnXià" height="200"></a>
-
-<a href="yinxia/latest/yinxia-tagline-latest.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="yinxia/latest/yinxia-tagline-reversed-latest.svg"><img src="yinxia/latest/yinxia-tagline-latest.svg" alt="刻印方寸  独具锋芒" height="48"></picture></a>
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="yinxia/latest/yinxia-card-narrow-dark-latest.svg">
+  <source media="(max-width: 640px)" srcset="yinxia/latest/yinxia-card-narrow-latest.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="yinxia/latest/yinxia-card-dark-latest.svg">
+  <img src="yinxia/latest/yinxia-card-latest.svg" alt="印夏 YìnXià 宣传图" width="100%">
+</picture>
 
 <table>
+<tr><td colspan="2" align="center"><a href="yinxia/latest/yinxia-primary-latest.svg"><img src="yinxia/latest/yinxia-primary-latest.svg" alt="印夏 YìnXià" height="111"></a><br><sub>点击图片打开标志原件（SVG）。上方是宣传图，不能当作标志使用。</sub></td></tr>
 <tr><td nowrap><b>品牌关系</b></td><td><a href="_series/xia/series.md">夏 Xià</a> 系列的子品牌</td></tr>
 <tr><td nowrap><b>标语</b></td><td><b>刻印方寸&nbsp; 独具锋芒</b><br><sub>kè yìn fāng cùn&nbsp; dú jù fēng máng</sub></td></tr>
 <tr><td nowrap><b>副标语</b></td><td>从第一笔到每一次亮相<br><sub>cóng dì yī bǐ dào měi yī cì liàng xiàng</sub></td></tr>
@@ -224,11 +240,15 @@
 
 > 下载的图样只能用于许可范围内的展示，以及获准的头像或项目用途。详见[使用声明](#yinxia-usage-notice)。
 
-<a href="yunxia/latest/yunxia-primary-latest.svg"><img src="yunxia/latest/yunxia-primary-latest.svg" alt="允夏 YǔnXià" height="200"></a>
-
-<a href="yunxia/latest/yunxia-tagline-latest.svg"><picture><source media="(prefers-color-scheme: dark)" srcset="yunxia/latest/yunxia-tagline-reversed-latest.svg"><img src="yunxia/latest/yunxia-tagline-latest.svg" alt="所允成文  依约循章" height="48"></picture></a>
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="yunxia/latest/yunxia-card-narrow-dark-latest.svg">
+  <source media="(max-width: 640px)" srcset="yunxia/latest/yunxia-card-narrow-latest.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="yunxia/latest/yunxia-card-dark-latest.svg">
+  <img src="yunxia/latest/yunxia-card-latest.svg" alt="允夏 YǔnXià 宣传图" width="100%">
+</picture>
 
 <table>
+<tr><td colspan="2" align="center"><a href="yunxia/latest/yunxia-primary-latest.svg"><img src="yunxia/latest/yunxia-primary-latest.svg" alt="允夏 YǔnXià" height="132"></a><br><sub>点击图片打开标志原件（SVG）。上方是宣传图，不能当作标志使用。</sub></td></tr>
 <tr><td nowrap><b>品牌关系</b></td><td><a href="_series/xia/series.md">夏 Xià</a> 系列的子品牌</td></tr>
 <tr><td nowrap><b>标语</b></td><td><b>所允成文&nbsp; 依约循章</b><br><sub>suǒ yǔn chéng wén&nbsp; yī yuē xún zhāng</sub></td></tr>
 <tr><td nowrap><b>副标语</b></td><td>在允诺之中守护创造的自由<br><sub>zài yǔn nuò zhī zhōng shǒu hù chuàng zào de zì yóu</sub></td></tr>
