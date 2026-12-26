@@ -121,6 +121,7 @@
 <tr><td nowrap><b>当前发布</b></td><td><a href="mengxia/releases/r3/release.md">r3 发布说明</a> · <a href="mengxia/releases/r3/guide.md">使用指南</a></td></tr>
 <tr><td nowrap><b>查看文件</b></td><td><a href="mengxia/latest/mengxia-primary-latest.svg">彩色</a> · <a href="mengxia/latest/mengxia-primary-mono-latest.svg">单色</a> · <a href="mengxia/latest/mengxia-primary-reversed-latest.svg">反白（用于深色背景）</a> · <a href="mengxia/latest/">当前版本文件</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/MengXia">项目主仓库</a></td></tr>
+<tr><td nowrap><b>动态标志</b></td><td><a href="mengxia/latest/mengxia-motion-001-intro-latest.svg"><img src="mengxia/latest/mengxia-motion-001-intro-latest.svg" alt="月下梦蝶" height="64"></a><br><a href="mengxia/latest/mengxia-motion-001-intro-latest.svg">月下梦蝶</a><br><sub>v004 · <a href="mengxia/motions/001-intro/motion.md">说明</a></sub></td></tr>
 </table>
 
 ---
