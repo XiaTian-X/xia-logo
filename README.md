@@ -308,7 +308,7 @@
 
 - **夏**：[头像图标 v001](https://github.com/XiaTian-X/xia-logo/tree/934ae2e4fe61178685187c7f93e7ca653eec1f1a/xia/icons/001-avatar/v001)、[动态标志 001 v003](https://github.com/XiaTian-X/xia-logo/tree/930a5d5bc333678e72e18c53d1cf00e79fc52362/xia/motions/001-intro/v003)
 - **习以成常**：[App 图标 v001](https://github.com/XiaTian-X/xia-logo/tree/1cfc2c94bee2dc78ebb271911ba7f882e12ef129/dayforge/icons/001-app/v001)、[动态标志 001 v001](https://github.com/XiaTian-X/xia-logo/tree/dcb525f5b30001441aace5249984a0ebc924390b/dayforge/motions/001-zheng/v001)、[动态标志 002 v001](https://github.com/XiaTian-X/xia-logo/tree/dcb525f5b30001441aace5249984a0ebc924390b/dayforge/motions/002-lockup/v001)
-- **规夏**：[动态标志 001 v003](https://github.com/XiaTian-X/xia-logo/tree/bc18251ca6cd84f8279b0a344b0c674e3643f96e/guixia/motions/001-intro/v003)
+- **规夏**：[动态标志 001 v003](https://github.com/XiaTian-X/xia-logo/tree/bc18251ca6cd84f8279b0a344b0c674e3643f96e/guixia/motions/001-intro/v003)、[v004](https://github.com/XiaTian-X/xia-logo/tree/119f21c60b87d4e6553a86e330952dfd41fc3ea1/guixia/motions/001-intro/v004)
 - **梦夏**：[动态标志 001 v004](https://github.com/XiaTian-X/xia-logo/tree/645b8967ea70883964e78c86731ca88b647c415f/mengxia/motions/001-intro/v004)
 - **养夏**：[App 图标 v009](https://github.com/XiaTian-X/xia-logo/tree/859e209ede2fdede9144a666a7e4959d9cdcd75c/yangxia/icons/001-app/v009)
 
@@ -333,6 +333,7 @@
 
 | 纳入日期 | 图样 | 固定提交 | 说明 |
 | --- | --- | --- | --- |
+| 2026/12/26 | 规夏动态标志 001 的 v004 | [`119f21c`](https://github.com/XiaTian-X/xia-logo/tree/119f21c60b87d4e6553a86e330952dfd41fc3ea1) | 拼音“Xià”改在“夏”印落下以后写出，其他动作不变。 |
 | 2026/12/26 | 梦夏动态标志 001 的 v004 | [`645b896`](https://github.com/XiaTian-X/xia-logo/tree/645b8967ea70883964e78c86731ca88b647c415f) | “月下梦蝶”，由梦夏 r3 的主版变化而来。 |
 | 2026/12/26 | 规夏动态标志 001 的 v003 | [`bc18251`](https://github.com/XiaTian-X/xia-logo/tree/bc18251ca6cd84f8279b0a344b0c674e3643f96e) | “以规画圆”，由规夏 r4 的主版变化而来。 |
 | 2026/12/26 | 夏动态标志 001 的 v003 | [`930a5d5`](https://github.com/XiaTian-X/xia-logo/tree/930a5d5bc333678e72e18c53d1cf00e79fc52362) | “盛夏成印”，由夏 r4 的主版变化而来。 |
