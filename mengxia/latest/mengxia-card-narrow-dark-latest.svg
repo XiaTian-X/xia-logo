@@ -49,11 +49,11 @@
       </g>
     </g>
   </g>
-  <g id="logo" data-release="r3" data-layout="primary" data-mode="color" transform="translate(181.58 66)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 538 392" id="yx-logo" width="356.84" height="260">
-  
-  
-  
-  
+  <g id="logo" data-release="r3" data-layout="primary" data-mode="color" transform="translate(170.87 51) scale(1.06)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 538 392" id="yx-logo" width="356.84" height="260">
+
+
+
+
   <path fill="#FBF3E8" d="M24 0H514A24 24 0 0 1 538 24V368A24 24 0 0 1 514 392H24A24 24 0 0 1 0 368V24A24 24 0 0 1 24 0Z" />
   <path fill="#B7A3D3" d="M119.23 250.33A54 54 0 0 1 75.18 152.98A96 96 0 1 1 196.13 228.28Z" />
   <path fill="#FBF3E8" stroke="#FBF3E8" stroke-width="10" stroke-linejoin="round" d="M105.23 266.33A54 54 0 0 1 68.08 166.14A96 96 0 1 1 183.48 249.7Z" />

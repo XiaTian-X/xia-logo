@@ -46,7 +46,7 @@ notice = """
 
 | 类别 | 纳入的文件 | 视觉规范与说明 |
 | --- | --- | --- |
-| 发布 | 该发布 `layouts/` 下的全部 SVG | 同目录的 `guide.md` |
+| 发布 | 该发布 `layouts/` 下的全部 SVG | 该发布目录下的 `guide.md`（与 `layouts/` 同级） |
 | 标语图 | 该版本的 `tagline.svg`，夏与习以成常另含 `tagline.dark.svg` | 标语图的 `tagline.md` |
 | 应用图标 | 该版本的 `icon.svg`，习以成常另含 `small.svg` | 图标的 `icon.md` |
 | 动态标志 | 该版本的 `motion.svg` | 动态标志的 `motion.md` |
