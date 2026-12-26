@@ -5,7 +5,7 @@
     <path fill="#FBF3E8" fill-opacity="0.17" d="M737.19 166.71L738.32 166.3L744.9 185.27L750.58 204.54L755.33 224.08L759.11 243.84L761.91 263.78L763.71 283.85L764.52 304L764.31 324.18L763.08 344.33L760.84 364.42L757.59 384.37L753.32 404.15L748.06 423.7L741.8 442.96L734.56 461.89L726.37 480.43L717.23 498.54L707.18 516.16L696.23 533.24L684.42 549.74L671.78 565.61A407 407 0 1 1 563.5 -48.47A5 5 0 0 1 558.5 -39.81A397 397 0 1 0 664.12 559.19L676.47 543.72L688.07 527.67L698.87 511.08L708.86 493.98L718.01 476.41L726.3 458.41L733.71 440.02L740.22 421.28L745.81 402.24L750.47 382.94L754.18 363.41L756.92 343.72L758.69 323.9L759.48 304L759.29 284.07L758.1 264.16L755.91 244.33L752.73 224.61L748.55 205.06L743.38 185.74L737.19 166.71Z"/>
   </g>
   <g id="content">
-    <rect x="338" y="366" width="44" height="4" rx="2" fill="#FBF3E8"/>
+    <rect x="338" y="384" width="44" height="4" rx="2" fill="#FBF3E8"/>
   </g>
   <g id="tagline" data-source="taglines/001-ruby/v002" data-mode="dark">
   <g data-line="1" transform="translate(46.15 482) scale(0.72)">
@@ -45,7 +45,7 @@
       </g>
     </g>
   </g>
-  <g id="logo" data-release="r4" data-layout="primary" data-mode="color" transform="translate(171.1 66)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 526 362" id="yx-logo" width="377.79" height="260">
+  <g id="logo" data-release="r4" data-layout="primary" data-mode="color" transform="translate(154.86 58) scale(1.086)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 526 362" id="yx-logo" width="377.79" height="260">
 
 
 

@@ -318,6 +318,8 @@
 | 动态标志 | 该版本的 `motion.svg` | 动态标志的 `motion.md` |
 | 固定地址副本 | 上述各固定提交的 `latest/` 中，由以上图样生成的 SVG，包括已有的彩色、单色和反白版 | 与对应图样相同 |
 
+固定链接指向图样纳入时的版本。使用前，请在本仓库找到对应版本的说明，查看文末是否有补充或勘误。例如，[印夏 r3 反白版的底板勘误](https://github.com/XiaTian-X/xia-logo/blob/e6d101e1a2903ce127e7f829a3c5a4750d102591/yinxia/releases/r3/guide.md?plain=1#L33-L37)和[养夏 App 图标 v009 的尺寸勘误](https://github.com/XiaTian-X/xia-logo/blob/e6d101e1a2903ce127e7f829a3c5a4750d102591/yangxia/icons/001-app/icon.md?plain=1#L29-L35)。
+
 **不在授权范围内**：
 
 - 未发布的探索稿，以及应用图标、动态标志和标语图的其他探索版本。
@@ -342,7 +344,7 @@
 | 2026/12/09 | 幕夏 r1 | [`9958270`](https://github.com/XiaTian-X/xia-logo/tree/995827067f4b7fc45d83517e84de0846dcfe5d97) | 按原许可纳入。 |
 | 2026/11/30 | 夏 r1、r2，梦夏、同夏、养夏、印夏、允夏的 r1 | [`68cef3f`](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e) | 按原许可纳入的首批图样。 |
 
-此前纳入的各版本继续有效。今后新增或替换的图样、配色与规范，须由 夏 Xià 另行确认。[固定素材清单与目录](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e)
+此前纳入的各版本继续有效。今后新增或替换的图样、配色与规范，须由 夏 Xià 另行确认。[首批六个品牌的素材快照（2026 年 11 月 30 日）](https://github.com/XiaTian-X/xia-logo/tree/68cef3f5ecb9789096b37f6aa6295c9aea0de72e)
 
 ### 许可版本与历史授权
 

@@ -9,7 +9,7 @@
     </g>
   </g>
   <g id="content">
-    <rect x="338" y="366" width="44" height="4" rx="2" fill="#6B4A8E"/>
+    <rect x="338" y="393" width="44" height="4" rx="2" fill="#6B4A8E"/>
   </g>
   <g id="tagline" data-source="taglines/001-ruby/v002">
   <g data-line="1" transform="translate(45.36 482) scale(0.72)">
@@ -49,7 +49,7 @@
       </g>
     </g>
   </g>
-  <g id="logo" data-release="r3" data-layout="primary" data-mode="color" transform="translate(170.87 51) scale(1.06)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 538 392" id="yx-logo" width="356.84" height="260">
+  <g id="logo" data-release="r3" data-layout="primary" data-mode="color" transform="translate(154.82 51) scale(1.15)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 538 392" id="yx-logo" width="356.84" height="260">
 
 
 
