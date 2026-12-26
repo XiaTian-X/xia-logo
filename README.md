@@ -304,7 +304,7 @@
 
 以下品牌另有应用图标或动态标志：
 
-- **夏**：[头像图标 v001](https://github.com/XiaTian-X/xia-logo/tree/934ae2e4fe61178685187c7f93e7ca653eec1f1a/xia/icons/001-avatar/v001)
+- **夏**：[头像图标 v001](https://github.com/XiaTian-X/xia-logo/tree/934ae2e4fe61178685187c7f93e7ca653eec1f1a/xia/icons/001-avatar/v001)、[动态标志 001 v003](https://github.com/XiaTian-X/xia-logo/tree/930a5d5bc333678e72e18c53d1cf00e79fc52362/xia/motions/001-intro/v003)
 - **习以成常**：[App 图标 v001](https://github.com/XiaTian-X/xia-logo/tree/1cfc2c94bee2dc78ebb271911ba7f882e12ef129/dayforge/icons/001-app/v001)、[动态标志 001 v001](https://github.com/XiaTian-X/xia-logo/tree/dcb525f5b30001441aace5249984a0ebc924390b/dayforge/motions/001-zheng/v001)、[动态标志 002 v001](https://github.com/XiaTian-X/xia-logo/tree/dcb525f5b30001441aace5249984a0ebc924390b/dayforge/motions/002-lockup/v001)
 - **养夏**：[App 图标 v009](https://github.com/XiaTian-X/xia-logo/tree/859e209ede2fdede9144a666a7e4959d9cdcd75c/yangxia/icons/001-app/v009)
 
@@ -329,6 +329,7 @@
 | --- | --- | --- | --- |
 | 2026/12/25 | 养夏 r4 | [`8ce05b1`](https://github.com/XiaTian-X/xia-logo/tree/8ce05b1ec84acdb46907f0984b6abb8ce391fd86) | 芽尖的小缺口改成若隐若现的细裂纹，外轮廓修圆。配色、标语和标语图不变。 |
 | 2026/12/25 | 规夏 r4、同夏 r4 | [`7804337`](https://github.com/XiaTian-X/xia-logo/tree/7804337a7c6682db523c0c3cdf30462be9156a5a) | 规夏印中圆弧的起笔更平滑，同夏的“同”和拼音“Tóng”向左移了一点。配色、标语和标语图不变。 |
+| 2026/12/26 | 夏动态标志 001 的 v003 | [`930a5d5`](https://github.com/XiaTian-X/xia-logo/tree/930a5d5bc333678e72e18c53d1cf00e79fc52362) | “盛夏成印”，由夏 r4 的主版变化而来。 |
 | 2026/12/18 | 夏 r4、其余八个品牌的 r3，九个品牌的标语图 v002 | [`2543a43`](https://github.com/XiaTian-X/xia-logo/tree/2543a4394b347d87b9e01e103e5ae3988bf1906c) | 标志与上一发布相同。标语拼音改为小写（夏的姓氏“Xià”仍大写），并登记了副标语。 |
 | 2026/12/18 | 规夏、梦夏、幕夏、同夏、养夏、印夏、允夏的 r2 和标语图 v001 | [`fa78bc6`](https://github.com/XiaTian-X/xia-logo/tree/fa78bc68c93ab967de6a470414a5455a47f2ff94) | 标志与 r1 相同，新登记了标语。 |
 | 2026/12/17 | 夏 r3、头像图标 v001、标语图 v001 | [`934ae2e`](https://github.com/XiaTian-X/xia-logo/tree/934ae2e4fe61178685187c7f93e7ca653eec1f1a) | 主版、横版与图标加了宣纸色圆角底板，底板是标志的一部分。头像图形与 r2 的 `avatar.svg` 相同，用作头像以“使用方式”中的限制为准。 |
