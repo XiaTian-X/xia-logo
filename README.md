@@ -37,6 +37,7 @@
 <tr><td nowrap><b>查看文件</b></td><td><a href="xia/latest/xia-primary-latest.svg">彩色</a> · <a href="xia/latest/xia-primary-mono-latest.svg">单色</a> · <a href="xia/latest/xia-primary-reversed-latest.svg">反白（用于深色背景）</a> · <a href="xia/latest/">当前版本文件</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X">GitHub 个人主页</a></td></tr>
 <tr><td nowrap><b>应用图标</b></td><td><a href="xia/latest/xia-icon-001-avatar-latest.svg"><img src="xia/latest/xia-icon-001-avatar-latest.svg" alt="头像" height="64"></a><br><a href="xia/latest/xia-icon-001-avatar-latest.svg">头像</a><br><sub>社交头像<br>v001 · <a href="xia/icons/001-avatar/icon.md">说明</a></sub></td></tr>
+<tr><td nowrap><b>动态标志</b></td><td><a href="xia/latest/xia-motion-001-intro-latest.svg"><img src="xia/latest/xia-motion-001-intro-latest.svg" alt="盛夏成印" height="64"></a><br><a href="xia/latest/xia-motion-001-intro-latest.svg">盛夏成印</a><br><sub>v003 · <a href="xia/motions/001-intro/motion.md">说明</a></sub></td></tr>
 </table>
 
 ---

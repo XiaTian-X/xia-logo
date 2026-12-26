@@ -1,0 +1,11 @@
+# 动态标志元数据（唯一事实来源），由 ./logo motion 命令维护，请勿手改
+[motion]
+name = "intro"
+title = "盛夏成印"
+created = "2026-12-26"
+
+[state]
+release = "r4"
+selected = "v003"
+pending = ""
+updated = "2026-12-26"
