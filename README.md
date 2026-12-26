@@ -93,7 +93,7 @@
 <tr><td nowrap><b>当前发布</b></td><td><a href="guixia/releases/r4/release.md">r4 发布说明</a> · <a href="guixia/releases/r4/guide.md">使用指南</a></td></tr>
 <tr><td nowrap><b>查看文件</b></td><td><a href="guixia/latest/guixia-primary-latest.svg">彩色</a> · <a href="guixia/latest/guixia-primary-mono-latest.svg">单色</a> · <a href="guixia/latest/guixia-primary-reversed-latest.svg">反白（用于深色背景）</a> · <a href="guixia/latest/">当前版本文件</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/GuiXia">项目主仓库</a></td></tr>
-<tr><td nowrap><b>动态标志</b></td><td><a href="guixia/latest/guixia-motion-001-intro-latest.svg"><img src="guixia/latest/guixia-motion-001-intro-latest.svg" alt="以规画圆" height="64"></a><br><a href="guixia/latest/guixia-motion-001-intro-latest.svg">以规画圆</a><br><sub>v003 · <a href="guixia/motions/001-intro/motion.md">说明</a></sub></td></tr>
+<tr><td nowrap><b>动态标志</b></td><td><a href="guixia/latest/guixia-motion-001-intro-latest.svg"><img src="guixia/latest/guixia-motion-001-intro-latest.svg" alt="以规画圆" height="64"></a><br><a href="guixia/latest/guixia-motion-001-intro-latest.svg">以规画圆</a><br><sub>v004 · <a href="guixia/motions/001-intro/motion.md">说明</a></sub></td></tr>
 </table>
 
 ---

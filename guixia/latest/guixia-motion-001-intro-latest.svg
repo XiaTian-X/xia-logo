@@ -10,7 +10,7 @@
 </linearGradient>
 <g>
 <rect x="296" y="262" width="168" height="76" fill="url(#xmg)"/>
-<animateTransform attributeName="transform" type="translate" dur="3.1s" fill="freeze" calcMode="spline" values="-168 0;-168 0;0 0;0 0" keyTimes="0;0.70968;0.83871;1" keySplines="0 0 1 1;.445 .05 .55 .95;0 0 1 1"/>
+<animateTransform attributeName="transform" type="translate" dur="3.1s" fill="freeze" calcMode="spline" values="-168 0;-168 0;0 0;0 0" keyTimes="0;0.90000;0.98065;1" keySplines="0 0 1 1;.445 .05 .55 .95;0 0 1 1"/>
 </g>
 </mask>
 </defs>
