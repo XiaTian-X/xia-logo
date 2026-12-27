@@ -264,6 +264,7 @@
 <tr><td nowrap><b>当前发布</b></td><td><a href="yunxia/releases/r3/release.md">r3 发布说明</a> · <a href="yunxia/releases/r3/guide.md">使用指南</a></td></tr>
 <tr><td nowrap><b>查看文件</b></td><td><a href="yunxia/latest/yunxia-primary-latest.svg">彩色</a> · <a href="yunxia/latest/yunxia-primary-mono-latest.svg">单色</a> · <a href="yunxia/latest/yunxia-primary-reversed-latest.svg">反白（用于深色背景）</a> · <a href="yunxia/latest/">当前版本文件</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/YunXia">项目主仓库</a> · <a href="https://github.com/XiaTian-X/YunXia-Agreements">协议仓库</a></td></tr>
+<tr><td nowrap><b>动态标志</b></td><td><a href="yunxia/latest/yunxia-motion-001-intro-latest.svg"><img src="yunxia/latest/yunxia-motion-001-intro-latest.svg" alt="叩门得允" height="64"></a><br><a href="yunxia/latest/yunxia-motion-001-intro-latest.svg">叩门得允</a><br><sub>v004 · <a href="yunxia/motions/001-intro/motion.md">说明</a></sub></td></tr>
 </table>
 
 ## 系列
