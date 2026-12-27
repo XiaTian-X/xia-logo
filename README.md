@@ -149,6 +149,7 @@
 <tr><td nowrap><b>当前发布</b></td><td><a href="muxia/releases/r3/release.md">r3 发布说明</a> · <a href="muxia/releases/r3/guide.md">使用指南</a></td></tr>
 <tr><td nowrap><b>查看文件</b></td><td><a href="muxia/latest/muxia-primary-latest.svg">彩色</a> · <a href="muxia/latest/muxia-primary-mono-latest.svg">单色</a> · <a href="muxia/latest/muxia-primary-reversed-latest.svg">反白（用于深色背景）</a> · <a href="muxia/latest/">当前版本文件</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/MuXia">项目主仓库</a></td></tr>
+<tr><td nowrap><b>动态标志</b></td><td><a href="muxia/latest/muxia-motion-001-intro-latest.svg"><img src="muxia/latest/muxia-motion-001-intro-latest.svg" alt="追光启幕" height="64"></a><br><a href="muxia/latest/muxia-motion-001-intro-latest.svg">追光启幕</a><br><sub>v004 · <a href="muxia/motions/001-intro/motion.md">说明</a></sub></td></tr>
 </table>
 
 ---
