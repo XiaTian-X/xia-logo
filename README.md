@@ -313,6 +313,7 @@
 - **规夏**：[动态标志 001 v003](https://github.com/XiaTian-X/xia-logo/tree/bc18251ca6cd84f8279b0a344b0c674e3643f96e/guixia/motions/001-intro/v003)、[v004](https://github.com/XiaTian-X/xia-logo/tree/119f21c60b87d4e6553a86e330952dfd41fc3ea1/guixia/motions/001-intro/v004)
 - **梦夏**：[动态标志 001 v004](https://github.com/XiaTian-X/xia-logo/tree/645b8967ea70883964e78c86731ca88b647c415f/mengxia/motions/001-intro/v004)
 - **幕夏**：[动态标志 001 v004](https://github.com/XiaTian-X/xia-logo/tree/85f5cd0800de51cc25b82c42648cf800d8400674/muxia/motions/001-intro/v004)
+- **同夏**：[动态标志 001 v004](https://github.com/XiaTian-X/xia-logo/tree/fb9b4644b50a83b9117155dc14d5bc216d049b50/tongxia/motions/001-intro/v004)
 - **养夏**：[App 图标 v009](https://github.com/XiaTian-X/xia-logo/tree/859e209ede2fdede9144a666a7e4959d9cdcd75c/yangxia/icons/001-app/v009)
 
 以上每一项都以链接指向的固定提交为准，纳入的文件如下：
@@ -336,6 +337,7 @@
 
 | 纳入日期 | 图样 | 固定提交 | 说明 |
 | --- | --- | --- | --- |
+| 2026/12/27 | 同夏动态标志 001 的 v004 | [`fb9b464`](https://github.com/XiaTian-X/xia-logo/tree/fb9b4644b50a83b9117155dc14d5bc216d049b50) | “合而为同”，由同夏 r4 的主版变化而来。 |
 | 2026/12/27 | 幕夏动态标志 001 的 v004 | [`85f5cd0`](https://github.com/XiaTian-X/xia-logo/tree/85f5cd0800de51cc25b82c42648cf800d8400674) | “追光启幕”，由幕夏 r3 的主版变化而来。 |
 | 2026/12/26 | 规夏动态标志 001 的 v004 | [`119f21c`](https://github.com/XiaTian-X/xia-logo/tree/119f21c60b87d4e6553a86e330952dfd41fc3ea1) | 拼音“Xià”改在“夏”印落下以后写出，其他动作不变。 |
 | 2026/12/26 | 梦夏动态标志 001 的 v004 | [`645b896`](https://github.com/XiaTian-X/xia-logo/tree/645b8967ea70883964e78c86731ca88b647c415f) | “月下梦蝶”，由梦夏 r3 的主版变化而来。 |
