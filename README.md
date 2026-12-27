@@ -177,6 +177,7 @@
 <tr><td nowrap><b>当前发布</b></td><td><a href="tongxia/releases/r4/release.md">r4 发布说明</a> · <a href="tongxia/releases/r4/guide.md">使用指南</a></td></tr>
 <tr><td nowrap><b>查看文件</b></td><td><a href="tongxia/latest/tongxia-primary-latest.svg">彩色</a> · <a href="tongxia/latest/tongxia-primary-mono-latest.svg">单色</a> · <a href="tongxia/latest/tongxia-primary-reversed-latest.svg">反白（用于深色背景）</a> · <a href="tongxia/latest/">当前版本文件</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/TongXia">项目主仓库</a></td></tr>
+<tr><td nowrap><b>动态标志</b></td><td><a href="tongxia/latest/tongxia-motion-001-intro-latest.svg"><img src="tongxia/latest/tongxia-motion-001-intro-latest.svg" alt="合而为同" height="64"></a><br><a href="tongxia/latest/tongxia-motion-001-intro-latest.svg">合而为同</a><br><sub>v004 · <a href="tongxia/motions/001-intro/motion.md">说明</a></sub></td></tr>
 </table>
 
 ---
