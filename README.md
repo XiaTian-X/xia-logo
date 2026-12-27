@@ -321,6 +321,7 @@
 - **同夏**：[动态标志 001 v004](https://github.com/XiaTian-X/xia-logo/tree/fb9b4644b50a83b9117155dc14d5bc216d049b50/tongxia/motions/001-intro/v004)
 - **养夏**：[App 图标 v009](https://github.com/XiaTian-X/xia-logo/tree/859e209ede2fdede9144a666a7e4959d9cdcd75c/yangxia/icons/001-app/v009)、[动态标志 001 v004](https://github.com/XiaTian-X/xia-logo/tree/d76aee99be38490557f594288e0e5f60268d786d/yangxia/motions/001-intro/v004)
 - **印夏**：[动态标志 001 v004](https://github.com/XiaTian-X/xia-logo/tree/d76aee99be38490557f594288e0e5f60268d786d/yinxia/motions/001-intro/v004)
+- **允夏**：[动态标志 001 v004](https://github.com/XiaTian-X/xia-logo/tree/b1bd84776488ca72964b5f5a6299ea2551b02438/yunxia/motions/001-intro/v004)
 
 以上每一项都以链接指向的固定提交为准，纳入的文件如下：
 
@@ -343,6 +344,7 @@
 
 | 纳入日期 | 图样 | 固定提交 | 说明 |
 | --- | --- | --- | --- |
+| 2026/12/27 | 允夏动态标志 001 的 v004 | [`b1bd847`](https://github.com/XiaTian-X/xia-logo/tree/b1bd84776488ca72964b5f5a6299ea2551b02438) | “叩门得允”，由允夏 r3 的主版变化而来。 |
 | 2026/12/27 | 印夏动态标志 001 的 v004 | [`d76aee9`](https://github.com/XiaTian-X/xia-logo/tree/d76aee99be38490557f594288e0e5f60268d786d) | “刻石成印”，由印夏 r3 的主版变化而来。 |
 | 2026/12/27 | 养夏动态标志 001 的 v004 | [`d76aee9`](https://github.com/XiaTian-X/xia-logo/tree/d76aee99be38490557f594288e0e5f60268d786d) | “日月养成”，由养夏 r4 的主版变化而来。 |
 | 2026/12/27 | 同夏动态标志 001 的 v004 | [`fb9b464`](https://github.com/XiaTian-X/xia-logo/tree/fb9b4644b50a83b9117155dc14d5bc216d049b50) | “合而为同”，由同夏 r4 的主版变化而来。 |
