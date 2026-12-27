@@ -208,6 +208,7 @@
 <tr><td nowrap><b>查看文件</b></td><td><a href="yangxia/latest/yangxia-primary-latest.svg">彩色</a> · <a href="yangxia/latest/yangxia-primary-mono-latest.svg">单色</a> · <a href="yangxia/latest/yangxia-primary-reversed-latest.svg">反白（用于深色背景）</a> · <a href="yangxia/latest/">当前版本文件</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/YangXia">项目主仓库</a></td></tr>
 <tr><td nowrap><b>应用图标</b></td><td><a href="yangxia/latest/yangxia-icon-001-app-latest.svg"><img src="yangxia/latest/yangxia-icon-001-app-latest.svg" alt="App 图标" height="64"></a><br><a href="yangxia/latest/yangxia-icon-001-app-latest.svg">App 图标</a><br><sub>v009 · <a href="yangxia/icons/001-app/icon.md">说明</a></sub></td></tr>
+<tr><td nowrap><b>动态标志</b></td><td><a href="yangxia/latest/yangxia-motion-001-intro-latest.svg"><img src="yangxia/latest/yangxia-motion-001-intro-latest.svg" alt="日月养成" height="64"></a><br><a href="yangxia/latest/yangxia-motion-001-intro-latest.svg">日月养成</a><br><sub>v004 · <a href="yangxia/motions/001-intro/motion.md">说明</a></sub></td></tr>
 </table>
 
 ---
@@ -235,6 +236,7 @@
 <tr><td nowrap><b>当前发布</b></td><td><a href="yinxia/releases/r3/release.md">r3 发布说明</a> · <a href="yinxia/releases/r3/guide.md">使用指南</a></td></tr>
 <tr><td nowrap><b>查看文件</b></td><td><a href="yinxia/latest/yinxia-primary-latest.svg">彩色</a> · <a href="yinxia/latest/yinxia-primary-mono-latest.svg">单色</a> · <a href="yinxia/latest/yinxia-primary-reversed-latest.svg">反白（用于深色背景）</a> · <a href="yinxia/latest/">当前版本文件</a></td></tr>
 <tr><td nowrap><b>链接</b></td><td><a href="https://github.com/XiaTian-X/YinXia">项目主仓库</a></td></tr>
+<tr><td nowrap><b>动态标志</b></td><td><a href="yinxia/latest/yinxia-motion-001-intro-latest.svg"><img src="yinxia/latest/yinxia-motion-001-intro-latest.svg" alt="刻石成印" height="64"></a><br><a href="yinxia/latest/yinxia-motion-001-intro-latest.svg">刻石成印</a><br><sub>v004 · <a href="yinxia/motions/001-intro/motion.md">说明</a></sub></td></tr>
 </table>
 
 ---
